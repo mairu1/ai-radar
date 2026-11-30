@@ -1,5 +1,137 @@
 [
   {
+    "id": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+    "source": "Microsoft Research",
+    "category": "research",
+    "published": "2026-11-30T17:00:54+00:00",
+    "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research…",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-11-30T15:00:00+00:00",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.…",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/autofa",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-11-30T13:56:10+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://mistral.ai/news/mistral-multimodal-embed",
+    "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed",
+    "source": "Mistral AI",
+    "category": "announcements",
+    "published": "2026-11-30T12:00:18+00:00",
+    "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/netomi-2026",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-11-30T08:00:00+00:00",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.37957",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "url": "https://arxiv.org/abs/2611.37957",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-11-30T05:00:00+00:00",
+    "summary": "arXiv:2611.37957v1 Announce Type: new Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are…",
+    "preprint": true,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.37941",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "url": "https://arxiv.org/abs/2611.37941",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-11-30T05:00:00+00:00",
+    "summary": "arXiv:2611.37941v1 Announce Type: cross Abstract: Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep…",
+    "preprint": true,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.37906",
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "url": "https://arxiv.org/abs/2611.37906",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-11-30T05:00:00+00:00",
+    "summary": "arXiv:2611.37906v1 Announce Type: new Abstract: Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual…",
+    "preprint": true,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.37881",
+    "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+    "url": "https://arxiv.org/abs/2611.37881",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-11-30T05:00:00+00:00",
+    "summary": "arXiv:2611.37881v1 Announce Type: cross Abstract: Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether…",
+    "preprint": true,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.37870",
+    "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+    "url": "https://arxiv.org/abs/2611.37870",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-11-30T05:00:00+00:00",
+    "summary": "arXiv:2611.37870v1 Announce Type: cross Abstract: Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work,…",
+    "preprint": true,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-11-30T00:00:00+00:00",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "preprint": false,
+    "discovered": "2026-11-30"
+  },
+  {
     "id": "https://huggingface.co/blog/video-trainium3",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "url": "https://huggingface.co/blog/video-trainium3",
@@ -143,6 +275,20 @@
     "discovered": "2026-11-25"
   },
   {
+    "id": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+    "title": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+    "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-11-25T02:17:40+00:00",
+    "summary": "",
+    "license": "nvidia-open-model-license",
+    "task": "not specified",
+    "gated": false,
+    "weight_files": 1,
+    "discovered": "2026-11-30"
+  },
+  {
     "id": "https://www.anthropic.com/research/migrating-api-to-rust",
     "title": "Migrating our Messages API to Rust",
     "url": "https://www.anthropic.com/research/migrating-api-to-rust",
@@ -163,6 +309,20 @@
     "summary": "",
     "preprint": false,
     "discovered": "2026-11-25"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "title": "nvidia/CodonFM-Encodon-5B-v1",
+    "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-11-24T21:21:14+00:00",
+    "summary": "",
+    "license": "nvidia-open-model-license",
+    "task": "not specified",
+    "gated": false,
+    "weight_files": 1,
+    "discovered": "2026-11-30"
   },
   {
     "id": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
@@ -771,6 +931,20 @@
     "summary": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model…",
     "preprint": false,
     "discovered": "2026-11-18"
+  },
+  {
+    "id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "title": "mistralai/Mistral-Multimodal-Embed-1B",
+    "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "source": "mistralai",
+    "category": "models",
+    "published": "2026-11-18T10:39:58+00:00",
+    "summary": "",
+    "license": "apache-2.0",
+    "task": "feature-extraction",
+    "gated": false,
+    "weight_files": 1,
+    "discovered": "2026-11-30"
   },
   {
     "id": "https://openai.com/index/the-silent-consensus",

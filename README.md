@@ -12,6 +12,36 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [We're rolling out a new model training control for Search Services History.](<https://blog.google/products-and-platforms/products/search/search-services-history-controls>)
+
+Google AI · 2026-11-30
+
+> Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.…
+
+#### [Mistral Multimodal Embed, aka Clipstral \| Mistral](<https://mistral.ai/news/mistral-multimodal-embed>)
+
+Mistral AI · 2026-11-30
+
+> Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
+
+#### [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>)
+
+OpenAI · 2026-11-30
+
+> Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+
+#### [People must remain in control of the future](<https://openai.com/index/people-must-remain-in-control-of-the-future>)
+
+OpenAI · 2026-11-30
+
+> OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+
+#### [Smart Biz iT builds a cyber coach for small businesses with dots](<https://openai.com/business/customer-stories/smart-biz-it-dots>)
+
+OpenAI · 2026-11-30
+
+> Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+
 #### [How Gemini is changing the game for Golden State's organization and fans.](<https://blog.google/products-and-platforms/products/gemini/gemini-golden-state>)
 
 Google AI · 2026-11-24
@@ -30,41 +60,37 @@ OpenAI · 2026-11-24
 
 > GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
 
-#### [Searching for distant planets with Astra](<https://openai.com/index/searching-for-distant-planets-with-astra>)
-
-OpenAI · 2026-11-24
-
-> See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.
-
-#### [How iFood scales coding agents across 15,000 repositories](<https://openai.com/index/ifood>)
-
-OpenAI · 2026-11-24
-
-#### [How Intentful uses dots to make more time for growth](<https://openai.com/business/customer-stories/intentful-dots>)
-
-OpenAI · 2026-11-24
-
-> Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
-
-#### [Clay helps sales teams win with Codex and ChatGPT](<https://openai.com/business/customer-stories/clay-plugins-openai>)
-
-OpenAI · 2026-11-24
-
-> ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
-
-#### [OpenAI and Cisco introduce Shirudo](<https://openai.com/index/introducing-shirudo>)
-
-OpenAI · 2026-11-23
-
-> OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.
-
 ### Models with published weights
+
+#### [nvidia/CodonFM-Encodon-5B-CDWT-v1](<https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1>)
+
+nvidia · 2026-11-25
+
+Task: not specified · License: nvidia-open-model-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/CodonFM-Encodon-5B-v1](<https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1>)
+
+nvidia · 2026-11-24
+
+Task: not specified · License: nvidia-open-model-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [microsoft/Aion-1.0-Instruct-2.3B](<https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B>)
 
 microsoft · 2026-11-18
 
 Task: text-generation · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [mistralai/Mistral-Multimodal-Embed-1B](<https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B>)
+
+mistralai · 2026-11-18
+
+Task: feature-extraction · License: apache-2.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
@@ -100,73 +126,51 @@ Task: text-generation · License: nvidia-open-model-agreement · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft](<https://huggingface.co/nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft>)
-
-nvidia · 2026-11-11
-
-Task: text-generation · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft](<https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft>)
-
-nvidia · 2026-11-11
-
-Task: text-generation · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Kimi-K3.1-Pro-NVFP4](<https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4>)
-
-nvidia · 2026-11-11
-
-Task: image-text-to-text · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [Forgotten, or just hidden? Stress testing how AI models unlearn](<https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn>)
+
+Microsoft Research · 2026-11-30
+
+> When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research…
+
+#### [AutoFA: Towards Targeted AI Improvement](<https://huggingface.co/blog/nvidia/autofa>)
+
+Hugging Face · 2026-11-30
+
+#### [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](<https://arxiv.org/abs/2611.37957>)
+
+arXiv cs.AI · 2026-11-30 · **Preprint**
+
+> arXiv:2611.37957v1 Announce Type: new Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are…
+
+#### [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](<https://arxiv.org/abs/2611.37941>)
+
+arXiv cs.AI · 2026-11-30 · **Preprint**
+
+> arXiv:2611.37941v1 Announce Type: cross Abstract: Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep…
+
+#### [A Proactive Longitudinal Clinical Agent for ICU Monitoring](<https://arxiv.org/abs/2611.37906>)
+
+arXiv cs.AI · 2026-11-30 · **Preprint**
+
+> arXiv:2611.37906v1 Announce Type: new Abstract: Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual…
+
+#### [Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation](<https://arxiv.org/abs/2611.37881>)
+
+arXiv cs.AI · 2026-11-30 · **Preprint**
+
+> arXiv:2611.37881v1 Announce Type: cross Abstract: Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether…
+
+#### [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](<https://arxiv.org/abs/2611.37870>)
+
+arXiv cs.AI · 2026-11-30 · **Preprint**
+
+> arXiv:2611.37870v1 Announce Type: cross Abstract: Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work,…
 
 #### [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](<https://huggingface.co/blog/video-trainium3>)
 
 Hugging Face · 2026-11-27
-
-#### [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](<https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin>)
-
-Hugging Face · 2026-11-26
-
-#### [Diverse Alternative Reasoning Traces for Hard Math Problems](<https://arxiv.org/abs/2611.34928>)
-
-arXiv cs.AI · 2026-11-26 · **Preprint**
-
-> arXiv:2611.34928v1 Announce Type: cross Abstract: Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier.…
-
-#### [How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches](<https://arxiv.org/abs/2611.34875>)
-
-arXiv cs.AI · 2026-11-26 · **Preprint**
-
-> arXiv:2611.34875v1 Announce Type: cross Abstract: Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether…
-
-#### [RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies](<https://arxiv.org/abs/2611.34864>)
-
-arXiv cs.AI · 2026-11-26 · **Preprint**
-
-> arXiv:2611.34864v1 Announce Type: cross Abstract: Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead…
-
-#### [BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding](<https://arxiv.org/abs/2611.34862>)
-
-arXiv cs.AI · 2026-11-26 · **Preprint**
-
-> arXiv:2611.34862v1 Announce Type: cross Abstract: We introduce BOP-Refer, the first benchmark for monocular 3D and 2D grounding of everyday and industrial objects sourced from…
-
-#### [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](<https://arxiv.org/abs/2611.34852>)
-
-arXiv cs.AI · 2026-11-26 · **Preprint**
-
-> arXiv:2611.34852v1 Announce Type: cross Abstract: Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks…
-
-#### [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<https://huggingface.co/blog/training-swarms>)
-
-Hugging Face · 2026-11-26
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
