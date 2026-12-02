@@ -12,53 +12,51 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
-#### [We're rolling out a new model training control for Search Services History.](<https://blog.google/products-and-platforms/products/search/search-services-history-controls>)
+#### [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](<https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian>)
 
-Google AI · 2026-11-30
+NVIDIA · 2026-12-02
 
-> Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.…
+> The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday…
 
-#### [Mistral Multimodal Embed, aka Clipstral \| Mistral](<https://mistral.ai/news/mistral-multimodal-embed>)
+#### [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](<https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26>)
 
-Mistral AI · 2026-11-30
+NVIDIA · 2026-12-01
 
-> Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.
+> NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber…
 
-#### [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>)
+#### [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](<https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai>)
 
-OpenAI · 2026-11-30
+NVIDIA · 2026-12-01
 
-> Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+> Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS…
 
-#### [People must remain in control of the future](<https://openai.com/index/people-must-remain-in-control-of-the-future>)
+#### [CellGemma: Predicting cell responses to help accelerate cancer research](<https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research>)
 
-OpenAI · 2026-11-30
+Google DeepMind · 2026-12-01
 
-> OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+#### [Accurate scientific data curation and citation verification with Google Antigravity](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity>)
 
-#### [Smart Biz iT builds a cyber coach for small businesses with dots](<https://openai.com/business/customer-stories/smart-biz-it-dots>)
+Google DeepMind · 2026-12-01
 
-OpenAI · 2026-11-30
+> New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
 
-> Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+#### [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>)
 
-#### [How Gemini is changing the game for Golden State's organization and fans.](<https://blog.google/products-and-platforms/products/gemini/gemini-golden-state>)
+OpenAI · 2026-12-01
 
-Google AI · 2026-11-24
+> OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
 
-> Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.
+#### [Voxtral Transcribe 3: Under the hood. \| Mistral](<https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive>)
 
-#### [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](<https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity>)
+Mistral AI · 2026-12-01
 
-Google DeepMind · 2026-11-24
+> Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a…
 
-> Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.
+#### [NVIDIA Advances Wireless Networks as Platforms for Physical AI](<https://blogs.nvidia.com/blog/wireless-networks-physical-ai>)
 
-#### [GPT-6 models demonstrate intrinsic protein-design capabilities](<https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities>)
+NVIDIA · 2026-12-01
 
-OpenAI · 2026-11-24
-
-> GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
+> Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new…
 
 ### Models with published weights
 
@@ -75,6 +73,14 @@ Weight files found in the repository. Check its model card and license before us
 nvidia · 2026-11-24
 
 Task: not specified · License: nvidia-open-model-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/Nemotron-3.5-Rerank-1B-NVFP4](<https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4>)
+
+nvidia · 2026-11-18
+
+Task: text-ranking · License: openmdw-1.1 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
@@ -118,15 +124,37 @@ Task: text-ranking · License: openmdw-1.1 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft](<https://huggingface.co/nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft>)
-
-nvidia · 2026-11-11
-
-Task: text-generation · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](<https://arxiv.org/abs/2611.41901>)
+
+arXiv cs.AI · 2026-12-01 · **Preprint**
+
+> arXiv:2611.41901v1 Announce Type: new Abstract: Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data.…
+
+#### [The Emergence of Action Spaces in Reinforcement Learning](<https://arxiv.org/abs/2611.41888>)
+
+arXiv cs.AI · 2026-12-01 · **Preprint**
+
+> arXiv:2611.41888v1 Announce Type: cross Abstract: In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this…
+
+#### [Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](<https://arxiv.org/abs/2611.41862>)
+
+arXiv cs.AI · 2026-12-01 · **Preprint**
+
+> arXiv:2611.41862v1 Announce Type: cross Abstract: Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently…
+
+#### [A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model](<https://arxiv.org/abs/2611.41820>)
+
+arXiv cs.AI · 2026-12-01 · **Preprint**
+
+> arXiv:2611.41820v1 Announce Type: new Abstract: We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving…
+
+#### [Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference](<https://arxiv.org/abs/2611.41819>)
+
+arXiv cs.AI · 2026-12-01 · **Preprint**
+
+> arXiv:2611.41819v1 Announce Type: cross Abstract: LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is…
 
 #### [Forgotten, or just hidden? Stress testing how AI models unlearn](<https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn>)
 
@@ -143,34 +171,6 @@ Hugging Face · 2026-11-30
 arXiv cs.AI · 2026-11-30 · **Preprint**
 
 > arXiv:2611.37957v1 Announce Type: new Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are…
-
-#### [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](<https://arxiv.org/abs/2611.37941>)
-
-arXiv cs.AI · 2026-11-30 · **Preprint**
-
-> arXiv:2611.37941v1 Announce Type: cross Abstract: Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep…
-
-#### [A Proactive Longitudinal Clinical Agent for ICU Monitoring](<https://arxiv.org/abs/2611.37906>)
-
-arXiv cs.AI · 2026-11-30 · **Preprint**
-
-> arXiv:2611.37906v1 Announce Type: new Abstract: Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual…
-
-#### [Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation](<https://arxiv.org/abs/2611.37881>)
-
-arXiv cs.AI · 2026-11-30 · **Preprint**
-
-> arXiv:2611.37881v1 Announce Type: cross Abstract: Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether…
-
-#### [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](<https://arxiv.org/abs/2611.37870>)
-
-arXiv cs.AI · 2026-11-30 · **Preprint**
-
-> arXiv:2611.37870v1 Announce Type: cross Abstract: Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work,…
-
-#### [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](<https://huggingface.co/blog/video-trainium3>)
-
-Hugging Face · 2026-11-27
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
