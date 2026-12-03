@@ -12,53 +12,87 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)
+
+OpenAI · 2026-12-02
+
+> OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+
+#### [How Leave a Nest’s CIO caught an outdated slide with his dot](<https://openai.com/business/customer-stories/leave-a-nest>)
+
+OpenAI · 2026-12-02
+
+> The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps…
+
+#### [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding \| Mistral](<https://mistral.ai/news/keyrings-textorca-watermark>)
+
+Mistral AI · 2026-12-02
+
+> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+
+#### [Content authenticity and detection tools for generative AI transparency \| Mistral](<https://mistral.ai/news/content-authenticity>)
+
+Mistral AI · 2026-12-02
+
+> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+
+#### [Joint statement on transition to post-quantum cryptography](<https://openai.com/index/joint-statement-post-quantum-cryptography>)
+
+OpenAI · 2026-12-02
+
+> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+
+#### [GLM 5.4 is now available on Mistral Cloud \| Mistral](<https://mistral.ai/news/glm-5-4>)
+
+Mistral AI · 2026-12-02
+
+> Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.
+
 #### [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](<https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian>)
 
 NVIDIA · 2026-12-02
 
 > The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday…
 
-#### [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](<https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26>)
+#### [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)
 
-NVIDIA · 2026-12-01
+OpenAI · 2026-12-02
 
-> NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber…
-
-#### [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](<https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai>)
-
-NVIDIA · 2026-12-01
-
-> Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS…
-
-#### [CellGemma: Predicting cell responses to help accelerate cancer research](<https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research>)
-
-Google DeepMind · 2026-12-01
-
-#### [Accurate scientific data curation and citation verification with Google Antigravity](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity>)
-
-Google DeepMind · 2026-12-01
-
-> New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
-
-#### [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>)
-
-OpenAI · 2026-12-01
-
-> OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
-
-#### [Voxtral Transcribe 3: Under the hood. \| Mistral](<https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive>)
-
-Mistral AI · 2026-12-01
-
-> Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a…
-
-#### [NVIDIA Advances Wireless Networks as Platforms for Physical AI](<https://blogs.nvidia.com/blog/wireless-networks-physical-ai>)
-
-NVIDIA · 2026-12-01
-
-> Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new…
+> OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
 
 ### Models with published weights
+
+#### [nvidia/asenavln-4b](<https://huggingface.co/nvidia/asenavln-4b>)
+
+nvidia · 2026-12-02
+
+Task: image-text-to-text · License: nvidia-oneway-noncommercial · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/Alpamayo2-Edge-Robotics](<https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics>)
+
+nvidia · 2026-11-30
+
+Task: robotics · License: nvidia-oneway-noncommercial · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/MiniMax-H3-FP8](<https://huggingface.co/nvidia/MiniMax-H3-FP8>)
+
+nvidia · 2026-11-25
+
+Task: text-to-video · License: nvidia-open-model-agreement · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/MiniMax-H3-NVFP4](<https://huggingface.co/nvidia/MiniMax-H3-NVFP4>)
+
+nvidia · 2026-11-25
+
+Task: text-to-video · License: nvidia-open-model-agreement · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/CodonFM-Encodon-5B-CDWT-v1](<https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1>)
 
@@ -92,85 +126,53 @@ Task: text-generation · License: mit · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [mistralai/Mistral-Multimodal-Embed-1B](<https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B>)
-
-mistralai · 2026-11-18
-
-Task: feature-extraction · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Qwen3.8-Flash-Next-NVFP4-QAD](<https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4-QAD>)
-
-nvidia · 2026-11-17
-
-Task: image-text-to-text · License: nvidia-open-model-license · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/MiMo-V2.6-Flash-RL-NVFP4](<https://huggingface.co/nvidia/MiMo-V2.6-Flash-RL-NVFP4>)
-
-nvidia · 2026-11-17
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Nemotron-3.5-Rerank-1B-BF16](<https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16>)
-
-nvidia · 2026-11-13
-
-Task: text-ranking · License: openmdw-1.1 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [SpatialDarwin: Harness Evolution for Spatial Reasoning](<https://arxiv.org/abs/2612.04338>)
+
+arXiv cs.AI · 2026-12-03 · **Preprint**
+
+> arXiv:2612.04338v1 Announce Type: cross Abstract: Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much…
+
+#### [AfterMath: Predicting 3D World Motion from Human and Robot Actions](<https://arxiv.org/abs/2612.04328>)
+
+arXiv cs.AI · 2026-12-03 · **Preprint**
+
+> arXiv:2612.04328v1 Announce Type: cross Abstract: Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this…
+
+#### [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](<https://arxiv.org/abs/2612.04309>)
+
+arXiv cs.AI · 2026-12-03 · **Preprint**
+
+> arXiv:2612.04309v1 Announce Type: cross Abstract: Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc.…
+
+#### [What Survives Preregistered Testing in Multi-Agent Handoffs?](<https://arxiv.org/abs/2612.04274>)
+
+arXiv cs.AI · 2026-12-03 · **Preprint**
+
+> arXiv:2612.04274v1 Announce Type: new Abstract: A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine,…
+
+#### [Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](<https://arxiv.org/abs/2612.04234>)
+
+arXiv cs.AI · 2026-12-03 · **Preprint**
+
+> arXiv:2612.04234v1 Announce Type: cross Abstract: AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine…
+
+#### [Wellbeing and AI use: a study of 2,000 Claude users](<https://www.anthropic.com/research/wellbeing-ai-use>)
+
+Anthropic Research · 2026-12-02
+
+> We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to…
+
+#### [Voice Code Bench joins the Open ASR Leaderboard](<https://huggingface.co/blog/voice-code-bench>)
+
+Hugging Face · 2026-12-02
 
 #### [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](<https://arxiv.org/abs/2611.41901>)
 
 arXiv cs.AI · 2026-12-01 · **Preprint**
 
 > arXiv:2611.41901v1 Announce Type: new Abstract: Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data.…
-
-#### [The Emergence of Action Spaces in Reinforcement Learning](<https://arxiv.org/abs/2611.41888>)
-
-arXiv cs.AI · 2026-12-01 · **Preprint**
-
-> arXiv:2611.41888v1 Announce Type: cross Abstract: In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this…
-
-#### [Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](<https://arxiv.org/abs/2611.41862>)
-
-arXiv cs.AI · 2026-12-01 · **Preprint**
-
-> arXiv:2611.41862v1 Announce Type: cross Abstract: Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently…
-
-#### [A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model](<https://arxiv.org/abs/2611.41820>)
-
-arXiv cs.AI · 2026-12-01 · **Preprint**
-
-> arXiv:2611.41820v1 Announce Type: new Abstract: We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving…
-
-#### [Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference](<https://arxiv.org/abs/2611.41819>)
-
-arXiv cs.AI · 2026-12-01 · **Preprint**
-
-> arXiv:2611.41819v1 Announce Type: cross Abstract: LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is…
-
-#### [Forgotten, or just hidden? Stress testing how AI models unlearn](<https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn>)
-
-Microsoft Research · 2026-11-30
-
-> When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research…
-
-#### [AutoFA: Towards Targeted AI Improvement](<https://huggingface.co/blog/nvidia/autofa>)
-
-Hugging Face · 2026-11-30
-
-#### [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](<https://arxiv.org/abs/2611.37957>)
-
-arXiv cs.AI · 2026-11-30 · **Preprint**
-
-> arXiv:2611.37957v1 Announce Type: new Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
