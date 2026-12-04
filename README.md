@@ -12,55 +12,103 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates>)
+
+Google AI · 2026-12-03
+
+> Mid-conversation instruction and tool changes preview
+
+#### [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026>)
+
+Google AI · 2026-12-03
+
+> iframe showing a hero asset moving through image cards depicting different AI news updates
+
+#### [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](<https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare>)
+
+NVIDIA · 2026-12-03
+
+> At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver…
+
+#### [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>)
+
+OpenAI · 2026-12-03
+
+> NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+
+#### [3 Gemini holiday trends — and prompts to try](<https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026>)
+
+Google AI · 2026-12-03
+
+> Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a…
+
+#### [How we measure alignment](<https://openai.com/index/how-we-measure-alignment>)
+
+OpenAI · 2026-12-03
+
+> We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it…
+
+#### [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)
+
+OpenAI · 2026-12-03
+
+> Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+
 #### [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)
 
 OpenAI · 2026-12-02
 
 > OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
 
-#### [How Leave a Nest’s CIO caught an outdated slide with his dot](<https://openai.com/business/customer-stories/leave-a-nest>)
-
-OpenAI · 2026-12-02
-
-> The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps…
-
-#### [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding \| Mistral](<https://mistral.ai/news/keyrings-textorca-watermark>)
-
-Mistral AI · 2026-12-02
-
-> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-
-#### [Content authenticity and detection tools for generative AI transparency \| Mistral](<https://mistral.ai/news/content-authenticity>)
-
-Mistral AI · 2026-12-02
-
-> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
-
-#### [Joint statement on transition to post-quantum cryptography](<https://openai.com/index/joint-statement-post-quantum-cryptography>)
-
-OpenAI · 2026-12-02
-
-> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
-
-#### [GLM 5.4 is now available on Mistral Cloud \| Mistral](<https://mistral.ai/news/glm-5-4>)
-
-Mistral AI · 2026-12-02
-
-> Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.
-
-#### [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](<https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian>)
-
-NVIDIA · 2026-12-02
-
-> The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday…
-
-#### [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](<https://openai.com/index/expanding-our-salesforce-partnership>)
-
-OpenAI · 2026-12-02
-
-> OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
-
 ### Models with published weights
+
+#### [microsoft/Sico-GUI-9B](<https://huggingface.co/microsoft/Sico-GUI-9B>)
+
+microsoft · 2026-12-04
+
+Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/Sico-GUI-4B](<https://huggingface.co/microsoft/Sico-GUI-4B>)
+
+microsoft · 2026-12-04
+
+Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/Sico-GUI-2B](<https://huggingface.co/microsoft/Sico-GUI-2B>)
+
+microsoft · 2026-12-04
+
+Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/Sico-GUI-0.8B](<https://huggingface.co/microsoft/Sico-GUI-0.8B>)
+
+microsoft · 2026-12-04
+
+Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [Qwen/Qwen4-35B-A3B-FP8](<https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8>)
+
+Qwen · 2026-12-03
+
+Task: image-text-to-text · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [Qwen/Qwen4-35B-A3B](<https://huggingface.co/Qwen/Qwen4-35B-A3B>)
+
+Qwen · 2026-12-03
+
+Task: image-text-to-text · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/asenavln-4b](<https://huggingface.co/nvidia/asenavln-4b>)
 
@@ -70,63 +118,49 @@ Task: image-text-to-text · License: nvidia-oneway-noncommercial · Access: unga
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/Alpamayo2-Edge-Robotics](<https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics>)
+#### [google/medgemma-2-26B-A4B-it](<https://huggingface.co/google/medgemma-2-26B-A4B-it>)
 
-nvidia · 2026-11-30
+google · 2026-12-01
 
-Task: robotics · License: nvidia-oneway-noncommercial · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/MiniMax-H3-FP8](<https://huggingface.co/nvidia/MiniMax-H3-FP8>)
-
-nvidia · 2026-11-25
-
-Task: text-to-video · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/MiniMax-H3-NVFP4](<https://huggingface.co/nvidia/MiniMax-H3-NVFP4>)
-
-nvidia · 2026-11-25
-
-Task: text-to-video · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/CodonFM-Encodon-5B-CDWT-v1](<https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1>)
-
-nvidia · 2026-11-25
-
-Task: not specified · License: nvidia-open-model-license · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/CodonFM-Encodon-5B-v1](<https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1>)
-
-nvidia · 2026-11-24
-
-Task: not specified · License: nvidia-open-model-license · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Nemotron-3.5-Rerank-1B-NVFP4](<https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4>)
-
-nvidia · 2026-11-18
-
-Task: text-ranking · License: openmdw-1.1 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [microsoft/Aion-1.0-Instruct-2.3B](<https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B>)
-
-microsoft · 2026-11-18
-
-Task: text-generation · License: mit · Access: ungated
+Task: image-text-to-text · License: health-ai-developer-foundations · Access: gated (approval or terms may apply)
 
 Weight files found in the repository. Check its model card and license before use.
 
 ### Research & engineering
+
+#### [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](<https://arxiv.org/abs/2612.06318>)
+
+arXiv cs.AI · 2026-12-04 · **Preprint**
+
+> arXiv:2612.06318v1 Announce Type: cross Abstract: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module…
+
+#### [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](<https://arxiv.org/abs/2612.06312>)
+
+arXiv cs.AI · 2026-12-04 · **Preprint**
+
+> arXiv:2612.06312v1 Announce Type: cross Abstract: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions…
+
+#### [Self-Reinforcing Creativity in Diffusion Generative Models](<https://arxiv.org/abs/2612.06302>)
+
+arXiv cs.AI · 2026-12-04 · **Preprint**
+
+> arXiv:2612.06302v1 Announce Type: cross Abstract: Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models…
+
+#### [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](<https://arxiv.org/abs/2612.06293>)
+
+arXiv cs.AI · 2026-12-04 · **Preprint**
+
+> arXiv:2612.06293v1 Announce Type: cross Abstract: Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as…
+
+#### [FireAnt: Efficient on-device agentic phone control](<https://arxiv.org/abs/2612.06285>)
+
+arXiv cs.AI · 2026-12-04 · **Preprint**
+
+> arXiv:2612.06285v1 Announce Type: new Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up…
+
+#### [Welcome Qwen 4: Cutting-edge intelligence on-device](<https://huggingface.co/blog/qwen4>)
+
+Hugging Face · 2026-12-04
 
 #### [SpatialDarwin: Harness Evolution for Spatial Reasoning](<https://arxiv.org/abs/2612.04338>)
 
@@ -139,40 +173,6 @@ arXiv cs.AI · 2026-12-03 · **Preprint**
 arXiv cs.AI · 2026-12-03 · **Preprint**
 
 > arXiv:2612.04328v1 Announce Type: cross Abstract: Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this…
-
-#### [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](<https://arxiv.org/abs/2612.04309>)
-
-arXiv cs.AI · 2026-12-03 · **Preprint**
-
-> arXiv:2612.04309v1 Announce Type: cross Abstract: Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc.…
-
-#### [What Survives Preregistered Testing in Multi-Agent Handoffs?](<https://arxiv.org/abs/2612.04274>)
-
-arXiv cs.AI · 2026-12-03 · **Preprint**
-
-> arXiv:2612.04274v1 Announce Type: new Abstract: A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine,…
-
-#### [Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](<https://arxiv.org/abs/2612.04234>)
-
-arXiv cs.AI · 2026-12-03 · **Preprint**
-
-> arXiv:2612.04234v1 Announce Type: cross Abstract: AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine…
-
-#### [Wellbeing and AI use: a study of 2,000 Claude users](<https://www.anthropic.com/research/wellbeing-ai-use>)
-
-Anthropic Research · 2026-12-02
-
-> We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to…
-
-#### [Voice Code Bench joins the Open ASR Leaderboard](<https://huggingface.co/blog/voice-code-bench>)
-
-Hugging Face · 2026-12-02
-
-#### [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](<https://arxiv.org/abs/2611.41901>)
-
-arXiv cs.AI · 2026-12-01 · **Preprint**
-
-> arXiv:2611.41901v1 Announce Type: new Abstract: Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data.…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
