@@ -12,6 +12,18 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)
+
+OpenAI · 2026-12-04
+
+> Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to…
+
+#### [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)
+
+OpenAI · 2026-12-04
+
+> Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
+
 #### [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates>)
 
 Google AI · 2026-12-03
@@ -47,18 +59,6 @@ Google AI · 2026-12-03
 OpenAI · 2026-12-03
 
 > We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it…
-
-#### [Pillsbury is rethinking access to its collective legal knowledge](<https://openai.com/business/customer-stories/pillsbury>)
-
-OpenAI · 2026-12-03
-
-> Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
-
-#### [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>)
-
-OpenAI · 2026-12-02
-
-> OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
 
 ### Models with published weights
 
@@ -158,6 +158,12 @@ arXiv cs.AI · 2026-12-04 · **Preprint**
 
 > arXiv:2612.06285v1 Announce Type: new Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up…
 
+#### [Measuring model capabilities for pacing the frontier](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>)
+
+Anthropic Research · 2026-12-04
+
+> Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+
 #### [Welcome Qwen 4: Cutting-edge intelligence on-device](<https://huggingface.co/blog/qwen4>)
 
 Hugging Face · 2026-12-04
@@ -167,12 +173,6 @@ Hugging Face · 2026-12-04
 arXiv cs.AI · 2026-12-03 · **Preprint**
 
 > arXiv:2612.04338v1 Announce Type: cross Abstract: Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much…
-
-#### [AfterMath: Predicting 3D World Motion from Human and Robot Actions](<https://arxiv.org/abs/2612.04328>)
-
-arXiv cs.AI · 2026-12-03 · **Preprint**
-
-> arXiv:2612.04328v1 Announce Type: cross Abstract: Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

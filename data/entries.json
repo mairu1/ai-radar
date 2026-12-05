@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-04T16:00:00+00:00",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to…",
+    "preprint": false,
+    "discovered": "2026-12-05"
+  },
+  {
     "id": "https://huggingface.co/microsoft/Sico-GUI-9B",
     "title": "microsoft/Sico-GUI-9B",
     "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
@@ -109,6 +120,28 @@
     "summary": "arXiv:2612.06285v1 Announce Type: new Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up…",
     "preprint": true,
     "discovered": "2026-12-04"
+  },
+  {
+    "id": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-04T00:00:00+00:00",
+    "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+    "preprint": false,
+    "discovered": "2026-12-05"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-04T00:00:00+00:00",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "preprint": false,
+    "discovered": "2026-12-05"
   },
   {
     "id": "https://huggingface.co/blog/qwen4",
