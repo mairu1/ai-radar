@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-05T09:00:00+00:00",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "preprint": false,
+    "discovered": "2026-12-06"
+  },
+  {
+    "id": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "Anthropic",
+    "category": "announcements",
+    "published": "2026-12-05T00:00:00+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-06"
+  },
+  {
     "id": "https://openai.com/index/expanding-ai-access-california-government",
     "title": "Expanding AI access for California’s public servants",
     "url": "https://openai.com/index/expanding-ai-access-california-government",

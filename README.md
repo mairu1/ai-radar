@@ -12,6 +12,16 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)
+
+OpenAI · 2026-12-05
+
+> OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
+
+#### [Joint statement from Anthropic and OpenAI on recent advances in cryptography](<https://www.anthropic.com/news/joint-statement-cryptography>)
+
+Anthropic · 2026-12-05
+
 #### [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)
 
 OpenAI · 2026-12-04
@@ -47,18 +57,6 @@ NVIDIA · 2026-12-03
 OpenAI · 2026-12-03
 
 > NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
-#### [3 Gemini holiday trends — and prompts to try](<https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026>)
-
-Google AI · 2026-12-03
-
-> Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a…
-
-#### [How we measure alignment](<https://openai.com/index/how-we-measure-alignment>)
-
-OpenAI · 2026-12-03
-
-> We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it…
 
 ### Models with published weights
 
