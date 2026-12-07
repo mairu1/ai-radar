@@ -12,6 +12,12 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Join Google and Kaggle’s new AI Evaluation Intensive](<https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027>)
+
+Google AI · 2026-12-07
+
+> Abstract intersecting boxes
+
 #### [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)
 
 OpenAI · 2026-12-05
@@ -52,13 +58,39 @@ NVIDIA · 2026-12-03
 
 > At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver…
 
-#### [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>)
-
-OpenAI · 2026-12-03
-
-> NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
 ### Models with published weights
+
+#### [CohereLabs/cohere-transcribe-2.0-nano-vllm](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm>)
+
+CohereLabs · 2026-12-04
+
+Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [CohereLabs/cohere-transcribe-2.0-vllm](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm>)
+
+CohereLabs · 2026-12-04
+
+Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [CohereLabs/cohere-transcribe-2.0-nano](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano>)
+
+CohereLabs · 2026-12-04
+
+Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [CohereLabs/cohere-transcribe-2.0](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0>)
+
+CohereLabs · 2026-12-04
+
+Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [microsoft/Sico-GUI-9B](<https://huggingface.co/microsoft/Sico-GUI-9B>)
 
@@ -92,85 +124,53 @@ Task: image-text-to-text · License: mit · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [Qwen/Qwen4-35B-A3B-FP8](<https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8>)
-
-Qwen · 2026-12-03
-
-Task: image-text-to-text · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [Qwen/Qwen4-35B-A3B](<https://huggingface.co/Qwen/Qwen4-35B-A3B>)
-
-Qwen · 2026-12-03
-
-Task: image-text-to-text · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/asenavln-4b](<https://huggingface.co/nvidia/asenavln-4b>)
-
-nvidia · 2026-12-02
-
-Task: image-text-to-text · License: nvidia-oneway-noncommercial · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [google/medgemma-2-26B-A4B-it](<https://huggingface.co/google/medgemma-2-26B-A4B-it>)
-
-google · 2026-12-01
-
-Task: image-text-to-text · License: health-ai-developer-foundations · Access: gated (approval or terms may apply)
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](<https://arxiv.org/abs/2612.07926>)
+
+arXiv cs.AI · 2026-12-07 · **Preprint**
+
+> arXiv:2612.07926v1 Announce Type: new Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs…
+
+#### [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](<https://arxiv.org/abs/2612.07894>)
+
+arXiv cs.AI · 2026-12-07 · **Preprint**
+
+> arXiv:2612.07894v1 Announce Type: cross Abstract: Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to…
+
+#### [PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning](<https://arxiv.org/abs/2612.07869>)
+
+arXiv cs.AI · 2026-12-07 · **Preprint**
+
+> arXiv:2612.07869v1 Announce Type: cross Abstract: Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support…
+
+#### [Unifying Reasoning and Planning through Energy Minimization](<https://arxiv.org/abs/2612.07853>)
+
+arXiv cs.AI · 2026-12-07 · **Preprint**
+
+> arXiv:2612.07853v1 Announce Type: cross Abstract: Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models…
+
+#### [EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](<https://arxiv.org/abs/2612.07782>)
+
+arXiv cs.AI · 2026-12-07 · **Preprint**
+
+> arXiv:2612.07782v1 Announce Type: cross Abstract: Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes…
+
+#### [Can coding agents accelerate social science?](<https://www.anthropic.com/research/social-science-rct>)
+
+Anthropic Research · 2026-12-07
+
+> We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group,…
+
+#### [Harness Adapters for All, Now!](<https://huggingface.co/blog/harness-adapters-for-all>)
+
+Hugging Face · 2026-12-07
 
 #### [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](<https://arxiv.org/abs/2612.06318>)
 
 arXiv cs.AI · 2026-12-04 · **Preprint**
 
 > arXiv:2612.06318v1 Announce Type: cross Abstract: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module…
-
-#### [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](<https://arxiv.org/abs/2612.06312>)
-
-arXiv cs.AI · 2026-12-04 · **Preprint**
-
-> arXiv:2612.06312v1 Announce Type: cross Abstract: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions…
-
-#### [Self-Reinforcing Creativity in Diffusion Generative Models](<https://arxiv.org/abs/2612.06302>)
-
-arXiv cs.AI · 2026-12-04 · **Preprint**
-
-> arXiv:2612.06302v1 Announce Type: cross Abstract: Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models…
-
-#### [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](<https://arxiv.org/abs/2612.06293>)
-
-arXiv cs.AI · 2026-12-04 · **Preprint**
-
-> arXiv:2612.06293v1 Announce Type: cross Abstract: Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as…
-
-#### [FireAnt: Efficient on-device agentic phone control](<https://arxiv.org/abs/2612.06285>)
-
-arXiv cs.AI · 2026-12-04 · **Preprint**
-
-> arXiv:2612.06285v1 Announce Type: new Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up…
-
-#### [Measuring model capabilities for pacing the frontier](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>)
-
-Anthropic Research · 2026-12-04
-
-> Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
-
-#### [Welcome Qwen 4: Cutting-edge intelligence on-device](<https://huggingface.co/blog/qwen4>)
-
-Hugging Face · 2026-12-04
-
-#### [SpatialDarwin: Harness Evolution for Spatial Reasoning](<https://arxiv.org/abs/2612.04338>)
-
-arXiv cs.AI · 2026-12-03 · **Preprint**
-
-> arXiv:2612.04338v1 Announce Type: cross Abstract: Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
