@@ -1,5 +1,137 @@
 [
   {
+    "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-08T17:00:00+00:00",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "source": "Google DeepMind",
+    "category": "announcements",
+    "published": "2026-12-08T14:20:38+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-08T08:00:00+00:00",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.11677",
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "url": "https://arxiv.org/abs/2612.11677",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11677v1 Announce Type: new Abstract: In a competitive market for AI models, should it be possible to substantially outperform the best single model at…",
+    "preprint": true,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.11675",
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "url": "https://arxiv.org/abs/2612.11675",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11675v1 Announce Type: cross Abstract: Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model…",
+    "preprint": true,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.11618",
+    "title": "Density speciation events in Diffusion Models: Hessian critical directions and modal leverage",
+    "url": "https://arxiv.org/abs/2612.11618",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11618v1 Announce Type: cross Abstract: We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a…",
+    "preprint": true,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.11579",
+    "title": "Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points",
+    "url": "https://arxiv.org/abs/2612.11579",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11579v1 Announce Type: new Abstract: Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient…",
+    "preprint": true,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.11472",
+    "title": "Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.11472",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "arXiv:2612.11472v1 Announce Type: cross Abstract: Visual modality suppression poses a significant challenge in multimodal reinforcement learning. Images carry rich scene information, yet their representations…",
+    "preprint": true,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in…",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
+    "id": "https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-12-08T00:00:00+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-08"
+  },
+  {
     "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
@@ -9,6 +141,20 @@
     "summary": "Abstract intersecting boxes",
     "preprint": false,
     "discovered": "2026-12-07"
+  },
+  {
+    "id": "https://huggingface.co/google/magenta-realtime-3",
+    "title": "google/magenta-realtime-3",
+    "url": "https://huggingface.co/google/magenta-realtime-3",
+    "source": "google",
+    "category": "models",
+    "published": "2026-12-07T16:20:48+00:00",
+    "summary": "",
+    "license": "cc-by-4.0",
+    "task": "audio-to-audio",
+    "gated": false,
+    "weight_files": 6,
+    "discovered": "2026-12-08"
   },
   {
     "id": "https://arxiv.org/abs/2612.07926",

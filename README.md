@@ -12,6 +12,34 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics>)
+
+Google AI · 2026-12-08
+
+> Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
+
+#### [Create and edit images in Search with Nano Banana 3, our best image model yet.](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search>)
+
+Google AI · 2026-12-08
+
+> Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+
+#### [Nano Banana 3 brings precise creative control to your images](<https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images>)
+
+Google DeepMind · 2026-12-08
+
+#### [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)
+
+OpenAI · 2026-12-08
+
+> See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+
+#### [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)
+
+OpenAI · 2026-12-08
+
+> Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+
 #### [Join Google and Kaggle’s new AI Evaluation Intensive](<https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027>)
 
 Google AI · 2026-12-07
@@ -28,37 +56,15 @@ OpenAI · 2026-12-05
 
 Anthropic · 2026-12-05
 
-#### [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)
-
-OpenAI · 2026-12-04
-
-> Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to…
-
-#### [Sierra completes 3 months of work in 2 days with Codex](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)
-
-OpenAI · 2026-12-04
-
-> Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
-
-#### [Introducing mid-conversation instructions in the Gemini API](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates>)
-
-Google AI · 2026-12-03
-
-> Mid-conversation instruction and tool changes preview
-
-#### [The latest AI news we announced in November 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026>)
-
-Google AI · 2026-12-03
-
-> iframe showing a hero asset moving through image cards depicting different AI news updates
-
-#### [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](<https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare>)
-
-NVIDIA · 2026-12-03
-
-> At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver…
-
 ### Models with published weights
+
+#### [google/magenta-realtime-3](<https://huggingface.co/google/magenta-realtime-3>)
+
+google · 2026-12-07
+
+Task: audio-to-audio · License: cc-by-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [CohereLabs/cohere-transcribe-2.0-nano-vllm](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm>)
 
@@ -116,61 +122,53 @@ Task: image-text-to-text · License: mit · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [microsoft/Sico-GUI-0.8B](<https://huggingface.co/microsoft/Sico-GUI-0.8B>)
-
-microsoft · 2026-12-04
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture](<https://arxiv.org/abs/2612.11677>)
+
+arXiv cs.AI · 2026-12-08 · **Preprint**
+
+> arXiv:2612.11677v1 Announce Type: new Abstract: In a competitive market for AI models, should it be possible to substantially outperform the best single model at…
+
+#### [HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models](<https://arxiv.org/abs/2612.11675>)
+
+arXiv cs.AI · 2026-12-08 · **Preprint**
+
+> arXiv:2612.11675v1 Announce Type: cross Abstract: Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model…
+
+#### [Density speciation events in Diffusion Models: Hessian critical directions and modal leverage](<https://arxiv.org/abs/2612.11618>)
+
+arXiv cs.AI · 2026-12-08 · **Preprint**
+
+> arXiv:2612.11618v1 Announce Type: cross Abstract: We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a…
+
+#### [Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points](<https://arxiv.org/abs/2612.11579>)
+
+arXiv cs.AI · 2026-12-08 · **Preprint**
+
+> arXiv:2612.11579v1 Announce Type: new Abstract: Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient…
+
+#### [Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning](<https://arxiv.org/abs/2612.11472>)
+
+arXiv cs.AI · 2026-12-08 · **Preprint**
+
+> arXiv:2612.11472v1 Announce Type: cross Abstract: Visual modality suppression poses a significant challenge in multimodal reinforcement learning. Images carry rich scene information, yet their representations…
+
+#### [Using Claude to find a new dwarf planet candidate in public telescope data](<https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data>)
+
+Anthropic Research · 2026-12-08
+
+> Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in…
+
+#### [Post-quantum SSH on the Hub](<https://huggingface.co/blog/ssh-post-quantum>)
+
+Hugging Face · 2026-12-08
 
 #### [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](<https://arxiv.org/abs/2612.07926>)
 
 arXiv cs.AI · 2026-12-07 · **Preprint**
 
 > arXiv:2612.07926v1 Announce Type: new Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs…
-
-#### [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](<https://arxiv.org/abs/2612.07894>)
-
-arXiv cs.AI · 2026-12-07 · **Preprint**
-
-> arXiv:2612.07894v1 Announce Type: cross Abstract: Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to…
-
-#### [PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning](<https://arxiv.org/abs/2612.07869>)
-
-arXiv cs.AI · 2026-12-07 · **Preprint**
-
-> arXiv:2612.07869v1 Announce Type: cross Abstract: Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support…
-
-#### [Unifying Reasoning and Planning through Energy Minimization](<https://arxiv.org/abs/2612.07853>)
-
-arXiv cs.AI · 2026-12-07 · **Preprint**
-
-> arXiv:2612.07853v1 Announce Type: cross Abstract: Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models…
-
-#### [EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](<https://arxiv.org/abs/2612.07782>)
-
-arXiv cs.AI · 2026-12-07 · **Preprint**
-
-> arXiv:2612.07782v1 Announce Type: cross Abstract: Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes…
-
-#### [Can coding agents accelerate social science?](<https://www.anthropic.com/research/social-science-rct>)
-
-Anthropic Research · 2026-12-07
-
-> We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group,…
-
-#### [Harness Adapters for All, Now!](<https://huggingface.co/blog/harness-adapters-for-all>)
-
-Hugging Face · 2026-12-07
-
-#### [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](<https://arxiv.org/abs/2612.06318>)
-
-arXiv cs.AI · 2026-12-04 · **Preprint**
-
-> arXiv:2612.06318v1 Announce Type: cross Abstract: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
