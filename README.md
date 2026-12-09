@@ -12,6 +12,36 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)
+
+OpenAI · 2026-12-09
+
+> Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+
+#### [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research>)
+
+Google AI · 2026-12-09
+
+> Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
+
+#### [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)
+
+OpenAI · 2026-12-09
+
+> Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+#### [How much water and electricity does AI use?](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>)
+
+OpenAI · 2026-12-09
+
+> New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+#### [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)
+
+OpenAI · 2026-12-08
+
+> Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+
 #### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics>)
 
 Google AI · 2026-12-08
@@ -28,35 +58,15 @@ Google AI · 2026-12-08
 
 Google DeepMind · 2026-12-08
 
-#### [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)
-
-OpenAI · 2026-12-08
-
-> See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-
-#### [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)
-
-OpenAI · 2026-12-08
-
-> Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-
-#### [Join Google and Kaggle’s new AI Evaluation Intensive](<https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027>)
-
-Google AI · 2026-12-07
-
-> Abstract intersecting boxes
-
-#### [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)
-
-OpenAI · 2026-12-05
-
-> OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-
-#### [Joint statement from Anthropic and OpenAI on recent advances in cryptography](<https://www.anthropic.com/news/joint-statement-cryptography>)
-
-Anthropic · 2026-12-05
-
 ### Models with published weights
+
+#### [nvidia/EgoHand-v2-EA](<https://huggingface.co/nvidia/EgoHand-v2-EA>)
+
+nvidia · 2026-12-08
+
+Task: not specified · License: nvidia-software-and-model-evaluation-license · Access: gated (approval or terms may apply)
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [google/magenta-realtime-3](<https://huggingface.co/google/magenta-realtime-3>)
 
@@ -114,61 +124,53 @@ Task: image-text-to-text · License: mit · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [microsoft/Sico-GUI-2B](<https://huggingface.co/microsoft/Sico-GUI-2B>)
-
-microsoft · 2026-12-04
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](<https://arxiv.org/abs/2612.13684>)
+
+arXiv cs.AI · 2026-12-09 · **Preprint**
+
+> arXiv:2612.13684v1 Announce Type: cross Abstract: We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following…
+
+#### [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](<https://arxiv.org/abs/2612.13675>)
+
+arXiv cs.AI · 2026-12-09 · **Preprint**
+
+> arXiv:2612.13675v1 Announce Type: new Abstract: As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number…
+
+#### [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](<https://arxiv.org/abs/2612.13645>)
+
+arXiv cs.AI · 2026-12-09 · **Preprint**
+
+> arXiv:2612.13645v1 Announce Type: new Abstract: Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in…
+
+#### [FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](<https://arxiv.org/abs/2612.13637>)
+
+arXiv cs.AI · 2026-12-09 · **Preprint**
+
+> arXiv:2612.13637v1 Announce Type: cross Abstract: Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual…
+
+#### [Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models](<https://arxiv.org/abs/2612.13589>)
+
+arXiv cs.AI · 2026-12-09 · **Preprint**
+
+> arXiv:2612.13589v1 Announce Type: cross Abstract: Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not…
+
+#### [The political economy of multi-agent governance](<https://www.anthropic.com/research/multi-agent-governance>)
+
+Anthropic Research · 2026-12-09
+
+> Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of…
+
+#### [Can Your Agent's Memory Find the Answer? Introducing recall-eval](<https://huggingface.co/blog/recall-eval>)
+
+Hugging Face · 2026-12-09
 
 #### [The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture](<https://arxiv.org/abs/2612.11677>)
 
 arXiv cs.AI · 2026-12-08 · **Preprint**
 
 > arXiv:2612.11677v1 Announce Type: new Abstract: In a competitive market for AI models, should it be possible to substantially outperform the best single model at…
-
-#### [HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models](<https://arxiv.org/abs/2612.11675>)
-
-arXiv cs.AI · 2026-12-08 · **Preprint**
-
-> arXiv:2612.11675v1 Announce Type: cross Abstract: Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model…
-
-#### [Density speciation events in Diffusion Models: Hessian critical directions and modal leverage](<https://arxiv.org/abs/2612.11618>)
-
-arXiv cs.AI · 2026-12-08 · **Preprint**
-
-> arXiv:2612.11618v1 Announce Type: cross Abstract: We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a…
-
-#### [Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points](<https://arxiv.org/abs/2612.11579>)
-
-arXiv cs.AI · 2026-12-08 · **Preprint**
-
-> arXiv:2612.11579v1 Announce Type: new Abstract: Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient…
-
-#### [Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning](<https://arxiv.org/abs/2612.11472>)
-
-arXiv cs.AI · 2026-12-08 · **Preprint**
-
-> arXiv:2612.11472v1 Announce Type: cross Abstract: Visual modality suppression poses a significant challenge in multimodal reinforcement learning. Images carry rich scene information, yet their representations…
-
-#### [Using Claude to find a new dwarf planet candidate in public telescope data](<https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data>)
-
-Anthropic Research · 2026-12-08
-
-> Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in…
-
-#### [Post-quantum SSH on the Hub](<https://huggingface.co/blog/ssh-post-quantum>)
-
-Hugging Face · 2026-12-08
-
-#### [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](<https://arxiv.org/abs/2612.07926>)
-
-arXiv cs.AI · 2026-12-07 · **Preprint**
-
-> arXiv:2612.07926v1 Announce Type: new Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
