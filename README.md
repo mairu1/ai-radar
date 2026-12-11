@@ -12,51 +12,51 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
-#### [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)
+#### [Accurate, robust transcription for real-world audio](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio>)
 
-OpenAI · 2026-12-09
+Google DeepMind · 2026-12-10
 
-> Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+#### [Search Live adds new visual responses for your voice conversations.](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live>)
 
-#### [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research>)
+Google AI · 2026-12-10
 
-Google AI · 2026-12-09
+> Google Search Live now delivers visual responses to support voice conversations. Get the details.
 
-> Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
+#### [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion>)
 
-#### [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)
+Google AI · 2026-12-10
 
-OpenAI · 2026-12-09
+> Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
 
-> Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+#### [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector>)
 
-#### [How much water and electricity does AI use?](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>)
+Google AI · 2026-12-10
 
-OpenAI · 2026-12-09
+> Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
 
-> New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+#### [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership>)
 
-#### [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)
+Google AI · 2026-12-10
 
-OpenAI · 2026-12-08
+> A barn in a grass field
 
-> Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+#### [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)
 
-#### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics>)
+OpenAI · 2026-12-10
 
-Google AI · 2026-12-08
+> OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San…
 
-> Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
+#### [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)
 
-#### [Create and edit images in Search with Nano Banana 3, our best image model yet.](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search>)
+OpenAI · 2026-12-10
 
-Google AI · 2026-12-08
+> On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report…
 
-> Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+#### [AlphaFold Kinome: Mapping the internal wiring of the cell](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell>)
 
-#### [Nano Banana 3 brings precise creative control to your images](<https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images>)
+Google DeepMind · 2026-12-10
 
-Google DeepMind · 2026-12-08
+> AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
 
 ### Models with published weights
 
@@ -126,51 +126,49 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
-#### [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](<https://arxiv.org/abs/2612.13684>)
+#### [The Open Data Behind Nemotron Models](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)
 
-arXiv cs.AI · 2026-12-09 · **Preprint**
+Hugging Face · 2026-12-10
 
-> arXiv:2612.13684v1 Announce Type: cross Abstract: We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following…
+#### [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](<https://arxiv.org/abs/2612.15475>)
 
-#### [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](<https://arxiv.org/abs/2612.13675>)
+arXiv cs.AI · 2026-12-10 · **Preprint**
 
-arXiv cs.AI · 2026-12-09 · **Preprint**
+> arXiv:2612.15475v1 Announce Type: new Abstract: As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental…
 
-> arXiv:2612.13675v1 Announce Type: new Abstract: As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number…
+#### [SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs](<https://arxiv.org/abs/2612.15396>)
 
-#### [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](<https://arxiv.org/abs/2612.13645>)
+arXiv cs.AI · 2026-12-10 · **Preprint**
 
-arXiv cs.AI · 2026-12-09 · **Preprint**
+> arXiv:2612.15396v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English…
 
-> arXiv:2612.13645v1 Announce Type: new Abstract: Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in…
+#### [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](<https://arxiv.org/abs/2612.15369>)
 
-#### [FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](<https://arxiv.org/abs/2612.13637>)
+arXiv cs.AI · 2026-12-10 · **Preprint**
 
-arXiv cs.AI · 2026-12-09 · **Preprint**
+> arXiv:2612.15369v1 Announce Type: cross Abstract: Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents…
 
-> arXiv:2612.13637v1 Announce Type: cross Abstract: Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual…
+#### [Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation](<https://arxiv.org/abs/2612.15362>)
 
-#### [Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models](<https://arxiv.org/abs/2612.13589>)
+arXiv cs.AI · 2026-12-10 · **Preprint**
 
-arXiv cs.AI · 2026-12-09 · **Preprint**
+> arXiv:2612.15362v1 Announce Type: cross Abstract: Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting…
 
-> arXiv:2612.13589v1 Announce Type: cross Abstract: Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not…
+#### [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](<https://arxiv.org/abs/2612.15352>)
 
-#### [The political economy of multi-agent governance](<https://www.anthropic.com/research/multi-agent-governance>)
+arXiv cs.AI · 2026-12-10 · **Preprint**
 
-Anthropic Research · 2026-12-09
+> arXiv:2612.15352v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied…
 
-> Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of…
+#### [Understanding the acceleration in AI capabilities](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>)
 
-#### [Can Your Agent's Memory Find the Answer? Introducing recall-eval](<https://huggingface.co/blog/recall-eval>)
+Anthropic Research · 2026-12-10
 
-Hugging Face · 2026-12-09
+> Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
 
-#### [The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture](<https://arxiv.org/abs/2612.11677>)
+#### [Phonon TTS now speaks 15 languages](<https://huggingface.co/blog/phonon-15-languages>)
 
-arXiv cs.AI · 2026-12-08 · **Preprint**
-
-> arXiv:2612.11677v1 Announce Type: new Abstract: In a competitive market for AI models, should it be possible to substantially outperform the best single model at…
+Hugging Face · 2026-12-10
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
