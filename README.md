@@ -12,6 +12,24 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
+
+OpenAI · 2026-12-11
+
+> We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+
+#### [Easing power grid congestion](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion>)
+
+Google DeepMind · 2026-12-11
+
+> CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
+
+#### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)
+
+OpenAI · 2026-12-11
+
+> Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes…
+
 #### [Accurate, robust transcription for real-world audio](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio>)
 
 Google DeepMind · 2026-12-10
@@ -40,25 +58,55 @@ Google AI · 2026-12-10
 
 > A barn in a grass field
 
-#### [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)
-
-OpenAI · 2026-12-10
-
-> OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San…
-
-#### [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)
-
-OpenAI · 2026-12-10
-
-> On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report…
-
-#### [AlphaFold Kinome: Mapping the internal wiring of the cell](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell>)
-
-Google DeepMind · 2026-12-10
-
-> AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
-
 ### Models with published weights
+
+#### [nvidia/NV-KERMT-70M-v2-1](<https://huggingface.co/nvidia/NV-KERMT-70M-v2-1>)
+
+nvidia · 2026-12-11
+
+Task: graph-ml · License: nvidia-open-model-agreement · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/moge-2-vitb-normal](<https://huggingface.co/microsoft/moge-2-vitb-normal>)
+
+microsoft · 2026-12-11
+
+Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/moge-2-vits-normal](<https://huggingface.co/microsoft/moge-2-vits-normal>)
+
+microsoft · 2026-12-11
+
+Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/moge-2-vitl-normal](<https://huggingface.co/microsoft/moge-2-vitl-normal>)
+
+microsoft · 2026-12-11
+
+Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [microsoft/moge-2-vitl](<https://huggingface.co/microsoft/moge-2-vitl>)
+
+microsoft · 2026-12-11
+
+Task: not specified · License: cc-by-nc-sa-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [CohereLabs/North-Mini-Code-1.0-dspark](<https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark>)
+
+CohereLabs · 2026-12-10
+
+Task: not specified · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/EgoHand-v2-EA](<https://huggingface.co/nvidia/EgoHand-v2-EA>)
 
@@ -76,99 +124,51 @@ Task: audio-to-audio · License: cc-by-4.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [CohereLabs/cohere-transcribe-2.0-nano-vllm](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm>)
-
-CohereLabs · 2026-12-04
-
-Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [CohereLabs/cohere-transcribe-2.0-vllm](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm>)
-
-CohereLabs · 2026-12-04
-
-Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [CohereLabs/cohere-transcribe-2.0-nano](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano>)
-
-CohereLabs · 2026-12-04
-
-Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [CohereLabs/cohere-transcribe-2.0](<https://huggingface.co/CohereLabs/cohere-transcribe-2.0>)
-
-CohereLabs · 2026-12-04
-
-Task: automatic-speech-recognition · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [microsoft/Sico-GUI-9B](<https://huggingface.co/microsoft/Sico-GUI-9B>)
-
-microsoft · 2026-12-04
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [microsoft/Sico-GUI-4B](<https://huggingface.co/microsoft/Sico-GUI-4B>)
-
-microsoft · 2026-12-04
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
 
-#### [The Open Data Behind Nemotron Models](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)
+#### [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](<https://arxiv.org/abs/2612.17347>)
 
-Hugging Face · 2026-12-10
+arXiv cs.AI · 2026-12-11 · **Preprint**
 
-#### [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](<https://arxiv.org/abs/2612.15475>)
+> arXiv:2612.17347v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing…
 
-arXiv cs.AI · 2026-12-10 · **Preprint**
+#### [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](<https://arxiv.org/abs/2612.17322>)
 
-> arXiv:2612.15475v1 Announce Type: new Abstract: As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental…
+arXiv cs.AI · 2026-12-11 · **Preprint**
 
-#### [SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs](<https://arxiv.org/abs/2612.15396>)
+> arXiv:2612.17322v1 Announce Type: cross Abstract: We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated…
 
-arXiv cs.AI · 2026-12-10 · **Preprint**
+#### [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](<https://arxiv.org/abs/2612.17319>)
 
-> arXiv:2612.15396v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English…
+arXiv cs.AI · 2026-12-11 · **Preprint**
 
-#### [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](<https://arxiv.org/abs/2612.15369>)
+> arXiv:2612.17319v1 Announce Type: cross Abstract: On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which…
 
-arXiv cs.AI · 2026-12-10 · **Preprint**
+#### [Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators](<https://arxiv.org/abs/2612.17285>)
 
-> arXiv:2612.15369v1 Announce Type: cross Abstract: Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents…
+arXiv cs.AI · 2026-12-11 · **Preprint**
 
-#### [Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation](<https://arxiv.org/abs/2612.15362>)
+> arXiv:2612.17285v1 Announce Type: cross Abstract: Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate…
 
-arXiv cs.AI · 2026-12-10 · **Preprint**
+#### [Intervened partial replay for multi-turn agent trajectory repair](<https://arxiv.org/abs/2612.17271>)
 
-> arXiv:2612.15362v1 Announce Type: cross Abstract: Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting…
+arXiv cs.AI · 2026-12-11 · **Preprint**
 
-#### [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](<https://arxiv.org/abs/2612.15352>)
+> arXiv:2612.17271v1 Announce Type: new Abstract: The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution,…
 
-arXiv cs.AI · 2026-12-10 · **Preprint**
+#### [Research Shaping the Future of AI: Microsoft at NeurIPS 2026](<https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026>)
 
-> arXiv:2612.15352v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied…
+Microsoft Research · 2026-12-11
 
-#### [Understanding the acceleration in AI capabilities](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>)
+> Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work…
 
-Anthropic Research · 2026-12-10
+#### [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](<https://huggingface.co/blog/training-swarms-part-2>)
 
-> Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+Hugging Face · 2026-12-11
 
-#### [Phonon TTS now speaks 15 languages](<https://huggingface.co/blog/phonon-15-languages>)
+#### [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<https://huggingface.co/blog/hf-s3ream>)
 
-Hugging Face · 2026-12-10
+Hugging Face · 2026-12-11
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

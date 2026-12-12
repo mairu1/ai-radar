@@ -2,6 +2,7 @@
 
 Each file groups entries by the UTC date they were first collected.
 
+- [2026-12-12](2026-12-12.md)
 - [2026-12-11](2026-12-11.md)
 - [2026-12-09](2026-12-09.md)
 - [2026-12-08](2026-12-08.md)
