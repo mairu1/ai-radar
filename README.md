@@ -12,53 +12,71 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)
+
+OpenAI · 2026-12-14
+
+> Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own…
+
+#### [Meet Skydive](<https://openai.com/index/meet-skydive>)
+
+OpenAI · 2026-12-14
+
+> Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+
+#### [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)
+
+OpenAI · 2026-12-14
+
+> Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+
+#### [What Should Companies Invest in When AI Models Keep Getting Better?](<https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better>)
+
+NVIDIA · 2026-12-14
+
+> Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help…
+
+#### [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)
+
+OpenAI · 2026-12-14
+
+> OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+
+#### [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)
+
+OpenAI · 2026-12-14
+
+> Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+
+#### [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)
+
+OpenAI · 2026-12-14
+
+> MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor…
+
 #### [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
 
 OpenAI · 2026-12-11
 
 > We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 
-#### [Easing power grid congestion](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion>)
-
-Google DeepMind · 2026-12-11
-
-> CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
-
-#### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)
-
-OpenAI · 2026-12-11
-
-> Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes…
-
-#### [Accurate, robust transcription for real-world audio](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio>)
-
-Google DeepMind · 2026-12-10
-
-#### [Search Live adds new visual responses for your voice conversations.](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live>)
-
-Google AI · 2026-12-10
-
-> Google Search Live now delivers visual responses to support voice conversations. Get the details.
-
-#### [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion>)
-
-Google AI · 2026-12-10
-
-> Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
-
-#### [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector>)
-
-Google AI · 2026-12-10
-
-> Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
-
-#### [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership>)
-
-Google AI · 2026-12-10
-
-> A barn in a grass field
-
 ### Models with published weights
+
+#### [nvidia/scenefields](<https://huggingface.co/nvidia/scenefields>)
+
+nvidia · 2026-12-12
+
+Task: image-segmentation · License: nvidia-open-model-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [deepseek-ai/DeepSeek-V4.1-Flash-1214](<https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>)
+
+deepseek-ai · 2026-12-12
+
+Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/NV-KERMT-70M-v2-1](<https://huggingface.co/nvidia/NV-KERMT-70M-v2-1>)
 
@@ -108,23 +126,43 @@ Task: not specified · License: apache-2.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/EgoHand-v2-EA](<https://huggingface.co/nvidia/EgoHand-v2-EA>)
-
-nvidia · 2026-12-08
-
-Task: not specified · License: nvidia-software-and-model-evaluation-license · Access: gated (approval or terms may apply)
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [google/magenta-realtime-3](<https://huggingface.co/google/magenta-realtime-3>)
-
-google · 2026-12-07
-
-Task: audio-to-audio · License: cc-by-4.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [Small model edits can remove AI refusal behavior, but a training-based defense persists](<https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists>)
+
+Microsoft Research · 2026-12-14
+
+> The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that…
+
+#### [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.19034>)
+
+arXiv cs.AI · 2026-12-14 · **Preprint**
+
+> arXiv:2612.19034v1 Announce Type: cross Abstract: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer…
+
+#### [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](<https://arxiv.org/abs/2612.19031>)
+
+arXiv cs.AI · 2026-12-14 · **Preprint**
+
+> arXiv:2612.19031v1 Announce Type: cross Abstract: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does…
+
+#### [A$\\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](<https://arxiv.org/abs/2612.19026>)
+
+arXiv cs.AI · 2026-12-14 · **Preprint**
+
+> arXiv:2612.19026v1 Announce Type: cross Abstract: Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with…
+
+#### [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](<https://arxiv.org/abs/2612.19022>)
+
+arXiv cs.AI · 2026-12-14 · **Preprint**
+
+> arXiv:2612.19022v1 Announce Type: new Abstract: Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of…
+
+#### [ITDRBench: An Agent in a China Shop](<https://arxiv.org/abs/2612.18871>)
+
+arXiv cs.AI · 2026-12-14 · **Preprint**
+
+> arXiv:2612.18871v1 Announce Type: new Abstract: In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and…
 
 #### [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](<https://arxiv.org/abs/2612.17347>)
 
@@ -137,38 +175,6 @@ arXiv cs.AI · 2026-12-11 · **Preprint**
 arXiv cs.AI · 2026-12-11 · **Preprint**
 
 > arXiv:2612.17322v1 Announce Type: cross Abstract: We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated…
-
-#### [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](<https://arxiv.org/abs/2612.17319>)
-
-arXiv cs.AI · 2026-12-11 · **Preprint**
-
-> arXiv:2612.17319v1 Announce Type: cross Abstract: On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which…
-
-#### [Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators](<https://arxiv.org/abs/2612.17285>)
-
-arXiv cs.AI · 2026-12-11 · **Preprint**
-
-> arXiv:2612.17285v1 Announce Type: cross Abstract: Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate…
-
-#### [Intervened partial replay for multi-turn agent trajectory repair](<https://arxiv.org/abs/2612.17271>)
-
-arXiv cs.AI · 2026-12-11 · **Preprint**
-
-> arXiv:2612.17271v1 Announce Type: new Abstract: The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution,…
-
-#### [Research Shaping the Future of AI: Microsoft at NeurIPS 2026](<https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026>)
-
-Microsoft Research · 2026-12-11
-
-> Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work…
-
-#### [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](<https://huggingface.co/blog/training-swarms-part-2>)
-
-Hugging Face · 2026-12-11
-
-#### [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<https://huggingface.co/blog/hf-s3ream>)
-
-Hugging Face · 2026-12-11
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
