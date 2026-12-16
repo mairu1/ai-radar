@@ -1,5 +1,115 @@
 [
   {
+    "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "source": "Google DeepMind",
+    "category": "announcements",
+    "published": "2026-12-16T16:00:35+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.25069",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.25069",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary": "arXiv:2612.25069v1 Announce Type: new Abstract: Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these…",
+    "preprint": true,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.25039",
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "url": "https://arxiv.org/abs/2612.25039",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary": "arXiv:2612.25039v1 Announce Type: cross Abstract: A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts…",
+    "preprint": true,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.25038",
+    "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+    "url": "https://arxiv.org/abs/2612.25038",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary": "arXiv:2612.25038v1 Announce Type: cross Abstract: Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most…",
+    "preprint": true,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.24963",
+    "title": "MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation",
+    "url": "https://arxiv.org/abs/2612.24963",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary": "arXiv:2612.24963v1 Announce Type: cross Abstract: 3D human pose estimation is a fundamental problem in computer vision that requires effective spatial-temporal reasoning. Most existing approaches…",
+    "preprint": true,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.24956",
+    "title": "WonderEcon: An Interactive LLM-Agent System for Simulating Economies",
+    "url": "https://arxiv.org/abs/2612.24956",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-16T05:00:00+00:00",
+    "summary": "arXiv:2612.24956v1 Announce Type: cross Abstract: How an economic shock propagates through the heterogeneous decisions of diverse economic roles and emerges as aggregate fluctuations is…",
+    "preprint": true,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "source": "Anthropic",
+    "category": "announcements",
+    "published": "2026-12-16T00:00:00+00:00",
+    "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "preprint": false,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-16T00:00:00+00:00",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "preprint": false,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-16T00:00:00+00:00",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "preprint": false,
+    "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://huggingface.co/blog/tokenizers-v1-release",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-12-16T00:00:00+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-16"
+  },
+  {
     "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
     "title": "Lyria 4: Evolving music generation into co-production",
     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",

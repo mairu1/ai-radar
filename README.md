@@ -12,6 +12,28 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
+
+Google DeepMind · 2026-12-16
+
+#### [Advancing the Model Hardware Standard with Arm](<https://www.anthropic.com/news/model-hardware-standard-arm>)
+
+Anthropic · 2026-12-16
+
+> We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
+
+#### [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
+
+OpenAI · 2026-12-16
+
+> Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+
+#### [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)
+
+OpenAI · 2026-12-16
+
+> Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
+
 #### [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
 
 Google DeepMind · 2026-12-15
@@ -33,26 +55,6 @@ OpenAI · 2026-12-15
 Google AI · 2026-12-15
 
 > a video showing the flow launch film
-
-#### [How Gemini 4 is helping scientists accelerate their research](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research>)
-
-Google DeepMind · 2026-12-15
-
-#### [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026>)
-
-Google AI · 2026-12-15
-
-> Dark blue graphic with a glowing mesh of connected dots and the text “Google AI &amp; Economy. AI in Science: Early insights.”
-
-#### [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026>)
-
-Google AI · 2026-12-15
-
-> Text "AI &amp; Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
-
-#### [Gemini Decision 2: A frontier decision model](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model>)
-
-Google DeepMind · 2026-12-15
 
 ### Models with published weights
 
@@ -122,6 +124,40 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](<https://arxiv.org/abs/2612.25069>)
+
+arXiv cs.AI · 2026-12-16 · **Preprint**
+
+> arXiv:2612.25069v1 Announce Type: new Abstract: Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these…
+
+#### [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](<https://arxiv.org/abs/2612.25039>)
+
+arXiv cs.AI · 2026-12-16 · **Preprint**
+
+> arXiv:2612.25039v1 Announce Type: cross Abstract: A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts…
+
+#### [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](<https://arxiv.org/abs/2612.25038>)
+
+arXiv cs.AI · 2026-12-16 · **Preprint**
+
+> arXiv:2612.25038v1 Announce Type: cross Abstract: Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most…
+
+#### [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](<https://arxiv.org/abs/2612.24963>)
+
+arXiv cs.AI · 2026-12-16 · **Preprint**
+
+> arXiv:2612.24963v1 Announce Type: cross Abstract: 3D human pose estimation is a fundamental problem in computer vision that requires effective spatial-temporal reasoning. Most existing approaches…
+
+#### [WonderEcon: An Interactive LLM-Agent System for Simulating Economies](<https://arxiv.org/abs/2612.24956>)
+
+arXiv cs.AI · 2026-12-16 · **Preprint**
+
+> arXiv:2612.24956v1 Announce Type: cross Abstract: How an economic shock propagates through the heterogeneous decisions of diverse economic roles and emerges as aggregate fluctuations is…
+
+#### [tokenizers v1.0.0: Faster. Correct. Everywhere.](<https://huggingface.co/blog/tokenizers-v1-release>)
+
+Hugging Face · 2026-12-16
+
 #### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
 
 Hugging Face · 2026-12-15
@@ -131,42 +167,6 @@ Hugging Face · 2026-12-15
 arXiv cs.AI · 2026-12-15 · **Preprint**
 
 > arXiv:2612.22959v1 Announce Type: cross Abstract: Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls…
-
-#### [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](<https://arxiv.org/abs/2612.22951>)
-
-arXiv cs.AI · 2026-12-15 · **Preprint**
-
-> arXiv:2612.22951v1 Announce Type: cross Abstract: We aim for a world that is not authored in advance but grows wherever the user goes. Such a…
-
-#### [Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](<https://arxiv.org/abs/2612.22921>)
-
-arXiv cs.AI · 2026-12-15 · **Preprint**
-
-> arXiv:2612.22921v1 Announce Type: cross Abstract: Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent…
-
-#### [Interpretability (Propositional and Mechanistic) Needs Behavior](<https://arxiv.org/abs/2612.22864>)
-
-arXiv cs.AI · 2026-12-15 · **Preprint**
-
-> arXiv:2612.22864v1 Announce Type: new Abstract: As LLMs become more capable, researchers have turned to \`\`under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs…
-
-#### [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](<https://arxiv.org/abs/2612.22815>)
-
-arXiv cs.AI · 2026-12-15 · **Preprint**
-
-> arXiv:2612.22815v1 Announce Type: new Abstract: Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of…
-
-#### [Anthropic Economic Index report: Undercurrents](<https://www.anthropic.com/research/economic-index-december-2026-report>)
-
-Anthropic Research · 2026-12-15
-
-> Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far,…
-
-#### [Anthropic Economic Index data release: December 2026](<https://www.anthropic.com/research/economic-index-data-release-december-2026>)
-
-Anthropic Research · 2026-12-15
-
-> We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
