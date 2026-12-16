@@ -12,55 +12,57 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
-#### [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)
+#### [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
 
-OpenAI · 2026-12-14
+Google DeepMind · 2026-12-15
 
-> Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own…
+#### [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)
 
-#### [Meet Skydive](<https://openai.com/index/meet-skydive>)
+OpenAI · 2026-12-15
 
-OpenAI · 2026-12-14
+> Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
 
-> Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+#### [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)
 
-#### [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)
+OpenAI · 2026-12-15
 
-OpenAI · 2026-12-14
+> OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously…
 
-> Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+#### [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview>)
 
-#### [What Should Companies Invest in When AI Models Keep Getting Better?](<https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better>)
+Google AI · 2026-12-15
 
-NVIDIA · 2026-12-14
+> a video showing the flow launch film
 
-> Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help…
+#### [How Gemini 4 is helping scientists accelerate their research](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research>)
 
-#### [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)
+Google DeepMind · 2026-12-15
 
-OpenAI · 2026-12-14
+#### [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026>)
 
-> OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+Google AI · 2026-12-15
 
-#### [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)
+> Dark blue graphic with a glowing mesh of connected dots and the text “Google AI &amp; Economy. AI in Science: Early insights.”
 
-OpenAI · 2026-12-14
+#### [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026>)
 
-> Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+Google AI · 2026-12-15
 
-#### [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)
+> Text "AI &amp; Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
 
-OpenAI · 2026-12-14
+#### [Gemini Decision 2: A frontier decision model](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model>)
 
-> MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor…
-
-#### [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
-
-OpenAI · 2026-12-11
-
-> We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+Google DeepMind · 2026-12-15
 
 ### Models with published weights
+
+#### [nvidia/Qwen4-35B-A3B-NVFP4](<https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4>)
+
+nvidia · 2026-12-14
+
+Task: text-generation · License: apache-2.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/scenefields](<https://huggingface.co/nvidia/scenefields>)
 
@@ -75,6 +77,14 @@ Weight files found in the repository. Check its model card and license before us
 deepseek-ai · 2026-12-12
 
 Task: image-text-to-text · License: mit · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/Amazon-FMR-Ergo-NVFP4](<https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4>)
+
+nvidia · 2026-12-11
+
+Task: text-generation · License: amazon-ergo-open-weights · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
@@ -110,71 +120,53 @@ Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [microsoft/moge-2-vitl](<https://huggingface.co/microsoft/moge-2-vitl>)
-
-microsoft · 2026-12-11
-
-Task: not specified · License: cc-by-nc-sa-4.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [CohereLabs/North-Mini-Code-1.0-dspark](<https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark>)
-
-CohereLabs · 2026-12-10
-
-Task: not specified · License: apache-2.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
 
-#### [Small model edits can remove AI refusal behavior, but a training-based defense persists](<https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists>)
+#### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
 
-Microsoft Research · 2026-12-14
+Hugging Face · 2026-12-15
 
-> The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that…
+#### [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](<https://arxiv.org/abs/2612.22959>)
 
-#### [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.19034>)
+arXiv cs.AI · 2026-12-15 · **Preprint**
 
-arXiv cs.AI · 2026-12-14 · **Preprint**
+> arXiv:2612.22959v1 Announce Type: cross Abstract: Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls…
 
-> arXiv:2612.19034v1 Announce Type: cross Abstract: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer…
+#### [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](<https://arxiv.org/abs/2612.22951>)
 
-#### [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](<https://arxiv.org/abs/2612.19031>)
+arXiv cs.AI · 2026-12-15 · **Preprint**
 
-arXiv cs.AI · 2026-12-14 · **Preprint**
+> arXiv:2612.22951v1 Announce Type: cross Abstract: We aim for a world that is not authored in advance but grows wherever the user goes. Such a…
 
-> arXiv:2612.19031v1 Announce Type: cross Abstract: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does…
+#### [Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](<https://arxiv.org/abs/2612.22921>)
 
-#### [A$\\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](<https://arxiv.org/abs/2612.19026>)
+arXiv cs.AI · 2026-12-15 · **Preprint**
 
-arXiv cs.AI · 2026-12-14 · **Preprint**
+> arXiv:2612.22921v1 Announce Type: cross Abstract: Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent…
 
-> arXiv:2612.19026v1 Announce Type: cross Abstract: Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with…
+#### [Interpretability (Propositional and Mechanistic) Needs Behavior](<https://arxiv.org/abs/2612.22864>)
 
-#### [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](<https://arxiv.org/abs/2612.19022>)
+arXiv cs.AI · 2026-12-15 · **Preprint**
 
-arXiv cs.AI · 2026-12-14 · **Preprint**
+> arXiv:2612.22864v1 Announce Type: new Abstract: As LLMs become more capable, researchers have turned to \`\`under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs…
 
-> arXiv:2612.19022v1 Announce Type: new Abstract: Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of…
+#### [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](<https://arxiv.org/abs/2612.22815>)
 
-#### [ITDRBench: An Agent in a China Shop](<https://arxiv.org/abs/2612.18871>)
+arXiv cs.AI · 2026-12-15 · **Preprint**
 
-arXiv cs.AI · 2026-12-14 · **Preprint**
+> arXiv:2612.22815v1 Announce Type: new Abstract: Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of…
 
-> arXiv:2612.18871v1 Announce Type: new Abstract: In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and…
+#### [Anthropic Economic Index report: Undercurrents](<https://www.anthropic.com/research/economic-index-december-2026-report>)
 
-#### [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](<https://arxiv.org/abs/2612.17347>)
+Anthropic Research · 2026-12-15
 
-arXiv cs.AI · 2026-12-11 · **Preprint**
+> Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far,…
 
-> arXiv:2612.17347v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing…
+#### [Anthropic Economic Index data release: December 2026](<https://www.anthropic.com/research/economic-index-data-release-december-2026>)
 
-#### [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](<https://arxiv.org/abs/2612.17322>)
+Anthropic Research · 2026-12-15
 
-arXiv cs.AI · 2026-12-11 · **Preprint**
-
-> arXiv:2612.17322v1 Announce Type: cross Abstract: We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated…
+> We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
