@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.27231",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "url": "https://arxiv.org/abs/2612.27231",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27231v1 Announce Type: cross Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability…",
+    "preprint": true,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.27115",
+    "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+    "url": "https://arxiv.org/abs/2612.27115",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27115v1 Announce Type: cross Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating…",
+    "preprint": true,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.27114",
+    "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+    "url": "https://arxiv.org/abs/2612.27114",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27114v1 Announce Type: cross Abstract: Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this,…",
+    "preprint": true,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.27085",
+    "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+    "url": "https://arxiv.org/abs/2612.27085",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27085v1 Announce Type: cross Abstract: Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported…",
+    "preprint": true,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.27068",
+    "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.27068",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-17T05:00:00+00:00",
+    "summary": "arXiv:2612.27068v1 Announce Type: new Abstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded…",
+    "preprint": true,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/perfectted",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-17T00:00:00+00:00",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha…",
+    "preprint": false,
+    "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "source": "Google DeepMind",
+    "category": "announcements",
+    "published": "2026-12-16T20:03:38+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-17"
+  },
+  {
     "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",

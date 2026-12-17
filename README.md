@@ -12,6 +12,16 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
+
+OpenAI · 2026-12-17
+
+> Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha…
+
+#### [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
+
+Google DeepMind · 2026-12-16
+
 #### [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
 
 Google DeepMind · 2026-12-16
@@ -43,18 +53,6 @@ Google DeepMind · 2026-12-15
 OpenAI · 2026-12-15
 
 > Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
-#### [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)
-
-OpenAI · 2026-12-15
-
-> OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously…
-
-#### [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview>)
-
-Google AI · 2026-12-15
-
-> a video showing the flow launch film
 
 ### Models with published weights
 
@@ -124,6 +122,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)
+
+arXiv cs.AI · 2026-12-17 · **Preprint**
+
+> arXiv:2612.27231v1 Announce Type: cross Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability…
+
+#### [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](<https://arxiv.org/abs/2612.27115>)
+
+arXiv cs.AI · 2026-12-17 · **Preprint**
+
+> arXiv:2612.27115v1 Announce Type: cross Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating…
+
+#### [CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning](<https://arxiv.org/abs/2612.27114>)
+
+arXiv cs.AI · 2026-12-17 · **Preprint**
+
+> arXiv:2612.27114v1 Announce Type: cross Abstract: Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this,…
+
+#### [Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering](<https://arxiv.org/abs/2612.27085>)
+
+arXiv cs.AI · 2026-12-17 · **Preprint**
+
+> arXiv:2612.27085v1 Announce Type: cross Abstract: Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported…
+
+#### [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](<https://arxiv.org/abs/2612.27068>)
+
+arXiv cs.AI · 2026-12-17 · **Preprint**
+
+> arXiv:2612.27068v1 Announce Type: new Abstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded…
+
 #### [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](<https://arxiv.org/abs/2612.25069>)
 
 arXiv cs.AI · 2026-12-16 · **Preprint**
@@ -141,32 +169,6 @@ arXiv cs.AI · 2026-12-16 · **Preprint**
 arXiv cs.AI · 2026-12-16 · **Preprint**
 
 > arXiv:2612.25038v1 Announce Type: cross Abstract: Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most…
-
-#### [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](<https://arxiv.org/abs/2612.24963>)
-
-arXiv cs.AI · 2026-12-16 · **Preprint**
-
-> arXiv:2612.24963v1 Announce Type: cross Abstract: 3D human pose estimation is a fundamental problem in computer vision that requires effective spatial-temporal reasoning. Most existing approaches…
-
-#### [WonderEcon: An Interactive LLM-Agent System for Simulating Economies](<https://arxiv.org/abs/2612.24956>)
-
-arXiv cs.AI · 2026-12-16 · **Preprint**
-
-> arXiv:2612.24956v1 Announce Type: cross Abstract: How an economic shock propagates through the heterogeneous decisions of diverse economic roles and emerges as aggregate fluctuations is…
-
-#### [tokenizers v1.0.0: Faster. Correct. Everywhere.](<https://huggingface.co/blog/tokenizers-v1-release>)
-
-Hugging Face · 2026-12-16
-
-#### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
-
-Hugging Face · 2026-12-15
-
-#### [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](<https://arxiv.org/abs/2612.22959>)
-
-arXiv cs.AI · 2026-12-15 · **Preprint**
-
-> arXiv:2612.22959v1 Announce Type: cross Abstract: Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
