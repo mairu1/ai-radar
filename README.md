@@ -12,6 +12,36 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Global post-election report](<https://openai.com/index/global-post-election-report>)
+
+OpenAI · 2026-12-17
+
+> OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
+
+#### [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app>)
+
+Google AI · 2026-12-17
+
+> The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
+
+#### [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed>)
+
+Google AI · 2026-12-17
+
+> EmbeddingGemma for Biomedicine
+
+#### [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026>)
+
+Google AI · 2026-12-17
+
+> Scrolling collage of various artistic works
+
+#### [Mistral 5. Nano and Flash](<https://mistral.ai/news/mistral-5>)
+
+Mistral AI · 2026-12-17
+
+> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+
 #### [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
 
 OpenAI · 2026-12-17
@@ -26,35 +56,23 @@ Google DeepMind · 2026-12-16
 
 Google DeepMind · 2026-12-16
 
-#### [Advancing the Model Hardware Standard with Arm](<https://www.anthropic.com/news/model-hardware-standard-arm>)
-
-Anthropic · 2026-12-16
-
-> We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
-
-#### [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
-
-OpenAI · 2026-12-16
-
-> Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
-
-#### [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)
-
-OpenAI · 2026-12-16
-
-> Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
-
-#### [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
-
-Google DeepMind · 2026-12-15
-
-#### [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)
-
-OpenAI · 2026-12-15
-
-> Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
 ### Models with published weights
+
+#### [mistralai/NemoChonk-Nano-95B-A7B-Preview](<https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview>)
+
+mistralai · 2026-12-16
+
+Task: not specified · License: mistral-5-ecosystem-open-weight-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [mistralai/NemoChonk-Flash-422B-A24B-Preview](<https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview>)
+
+mistralai · 2026-12-16
+
+Task: not specified · License: mistral-5-ecosystem-open-weight-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/Qwen4-35B-A3B-NVFP4](<https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4>)
 
@@ -104,71 +122,51 @@ Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [microsoft/moge-2-vits-normal](<https://huggingface.co/microsoft/moge-2-vits-normal>)
-
-microsoft · 2026-12-11
-
-Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [microsoft/moge-2-vitl-normal](<https://huggingface.co/microsoft/moge-2-vitl-normal>)
-
-microsoft · 2026-12-11
-
-Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
+
+Hugging Face · 2026-12-18
+
+#### [Joint Discrete Diffusion](<https://arxiv.org/abs/2612.29437>)
+
+arXiv cs.AI · 2026-12-18 · **Preprint**
+
+> arXiv:2612.29437v1 Announce Type: cross Abstract: Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.…
+
+#### [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](<https://arxiv.org/abs/2612.29411>)
+
+arXiv cs.AI · 2026-12-18 · **Preprint**
+
+> arXiv:2612.29411v1 Announce Type: cross Abstract: Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information,…
+
+#### [Self-Induced Livelock in LLM Agent Harnesses](<https://arxiv.org/abs/2612.29384>)
+
+arXiv cs.AI · 2026-12-18 · **Preprint**
+
+> arXiv:2612.29384v1 Announce Type: cross Abstract: A coding agent can read the right files yet never see them together. Its harness calls the language model…
+
+#### [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](<https://arxiv.org/abs/2612.29305>)
+
+arXiv cs.AI · 2026-12-18 · **Preprint**
+
+> arXiv:2612.29305v1 Announce Type: new Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions…
+
+#### [Coordinating AI Agent Emergency Shutdowns](<https://arxiv.org/abs/2612.29291>)
+
+arXiv cs.AI · 2026-12-18 · **Preprint**
+
+> arXiv:2612.29291v1 Announce Type: cross Abstract: AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours…
+
+#### [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
+
+Hugging Face · 2026-12-18
 
 #### [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)
 
 arXiv cs.AI · 2026-12-17 · **Preprint**
 
 > arXiv:2612.27231v1 Announce Type: cross Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability…
-
-#### [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](<https://arxiv.org/abs/2612.27115>)
-
-arXiv cs.AI · 2026-12-17 · **Preprint**
-
-> arXiv:2612.27115v1 Announce Type: cross Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating…
-
-#### [CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning](<https://arxiv.org/abs/2612.27114>)
-
-arXiv cs.AI · 2026-12-17 · **Preprint**
-
-> arXiv:2612.27114v1 Announce Type: cross Abstract: Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this,…
-
-#### [Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering](<https://arxiv.org/abs/2612.27085>)
-
-arXiv cs.AI · 2026-12-17 · **Preprint**
-
-> arXiv:2612.27085v1 Announce Type: cross Abstract: Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported…
-
-#### [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](<https://arxiv.org/abs/2612.27068>)
-
-arXiv cs.AI · 2026-12-17 · **Preprint**
-
-> arXiv:2612.27068v1 Announce Type: new Abstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded…
-
-#### [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](<https://arxiv.org/abs/2612.25069>)
-
-arXiv cs.AI · 2026-12-16 · **Preprint**
-
-> arXiv:2612.25069v1 Announce Type: new Abstract: Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these…
-
-#### [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](<https://arxiv.org/abs/2612.25039>)
-
-arXiv cs.AI · 2026-12-16 · **Preprint**
-
-> arXiv:2612.25039v1 Announce Type: cross Abstract: A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts…
-
-#### [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](<https://arxiv.org/abs/2612.25038>)
-
-arXiv cs.AI · 2026-12-16 · **Preprint**
-
-> arXiv:2612.25038v1 Announce Type: cross Abstract: Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
