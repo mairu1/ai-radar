@@ -12,51 +12,63 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
-#### [Global post-election report](<https://openai.com/index/global-post-election-report>)
+#### [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
 
-OpenAI · 2026-12-17
+Google AI · 2026-12-18
 
-> OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
+> Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
 
-#### [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app>)
+#### [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
 
-Google AI · 2026-12-17
+OpenAI · 2026-12-18
 
-> The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
+> OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
-#### [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed>)
+#### [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
 
-Google AI · 2026-12-17
+OpenAI · 2026-12-18
 
-> EmbeddingGemma for Biomedicine
+> GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real…
 
-#### [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026>)
+#### [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)
 
-Google AI · 2026-12-17
+OpenAI · 2026-12-18
 
-> Scrolling collage of various artistic works
+> Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
 
-#### [Mistral 5. Nano and Flash](<https://mistral.ai/news/mistral-5>)
+#### [Expanding our safeguards on AI research](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)
 
-Mistral AI · 2026-12-17
+Anthropic · 2026-12-18
 
-> The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+> Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves…
 
-#### [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
+#### [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
 
-OpenAI · 2026-12-17
+OpenAI · 2026-12-18
 
-> Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha…
+> Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 
-#### [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
+#### [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)
 
-Google DeepMind · 2026-12-16
+OpenAI · 2026-12-18
 
-#### [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
+> OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated…
 
-Google DeepMind · 2026-12-16
+#### [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)
+
+OpenAI · 2026-12-18
+
+> GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 
 ### Models with published weights
+
+#### [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](<https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B>)
+
+nvidia · 2026-12-18
+
+Task: text-generation · License: openmdw-1.1 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [mistralai/NemoChonk-Nano-95B-A7B-Preview](<https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview>)
 
@@ -111,14 +123,6 @@ Weight files found in the repository. Check its model card and license before us
 nvidia · 2026-12-11
 
 Task: graph-ml · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [microsoft/moge-2-vitb-normal](<https://huggingface.co/microsoft/moge-2-vitb-normal>)
-
-microsoft · 2026-12-11
-
-Task: depth-estimation · License: cc-by-nc-sa-4.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 

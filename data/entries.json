@@ -1,5 +1,63 @@
 [
   {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-18T16:00:00+00:00",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T11:30:00+00:00",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T08:00:00+00:00",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real…",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T08:00:00+00:00",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-12-18T05:31:50+00:00",
+    "summary": "",
+    "license": "openmdw-1.1",
+    "task": "text-generation",
+    "gated": false,
+    "weight_files": 13,
+    "discovered": "2026-12-19"
+  },
+  {
     "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -64,6 +122,50 @@
     "summary": "arXiv:2612.29291v1 Announce Type: cross Abstract: AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours…",
     "preprint": true,
     "discovered": "2026-12-18"
+  },
+  {
+    "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic",
+    "category": "announcements",
+    "published": "2026-12-18T00:00:00+00:00",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves…",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T00:00:00+00:00",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T00:00:00+00:00",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated…",
+    "preprint": false,
+    "discovered": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-18T00:00:00+00:00",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "preprint": false,
+    "discovered": "2026-12-19"
   },
   {
     "id": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -185,6 +287,17 @@
     "summary": "arXiv:2612.27068v1 Announce Type: new Abstract: In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded…",
     "preprint": true,
     "discovered": "2026-12-17"
+  },
+  {
+    "id": "https://www.anthropic.com/research/progress-on-flashprove",
+    "title": "Progress on FlashProve: New features and improved efficiency",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-17T00:00:00+00:00",
+    "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds…",
+    "preprint": false,
+    "discovered": "2026-12-19"
   },
   {
     "id": "https://openai.com/business/customer-stories/perfectted",
