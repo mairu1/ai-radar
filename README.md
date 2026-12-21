@@ -12,6 +12,24 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)
+
+OpenAI · 2026-12-21
+
+> OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…
+
+#### [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)
+
+OpenAI · 2026-12-21
+
+> In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+
+#### [The next generation of game development](<https://openai.com/index/next-generation-game-development>)
+
+OpenAI · 2026-12-21
+
+> OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+
 #### [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
 
 Google AI · 2026-12-18
@@ -41,24 +59,6 @@ OpenAI · 2026-12-18
 Anthropic · 2026-12-18
 
 > Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves…
-
-#### [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
-
-OpenAI · 2026-12-18
-
-> Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-
-#### [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)
-
-OpenAI · 2026-12-18
-
-> OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated…
-
-#### [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)
-
-OpenAI · 2026-12-18
-
-> GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 
 ### Models with published weights
 
@@ -128,6 +128,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](<https://arxiv.org/abs/2612.31345>)
+
+arXiv cs.AI · 2026-12-21 · **Preprint**
+
+> arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source…
+
+#### [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](<https://arxiv.org/abs/2612.31328>)
+
+arXiv cs.AI · 2026-12-21 · **Preprint**
+
+> arXiv:2612.31328v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments…
+
+#### [Can Misalignment Spiral out of Control in AI Agent Teams?](<https://arxiv.org/abs/2612.31309>)
+
+arXiv cs.AI · 2026-12-21 · **Preprint**
+
+> arXiv:2612.31309v1 Announce Type: new Abstract: Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face…
+
+#### [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](<https://arxiv.org/abs/2612.31265>)
+
+arXiv cs.AI · 2026-12-21 · **Preprint**
+
+> arXiv:2612.31265v1 Announce Type: new Abstract: Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear…
+
+#### [LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](<https://arxiv.org/abs/2612.31206>)
+
+arXiv cs.AI · 2026-12-21 · **Preprint**
+
+> arXiv:2612.31206v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf…
+
 #### [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
 
 Hugging Face · 2026-12-18
@@ -143,34 +173,6 @@ arXiv cs.AI · 2026-12-18 · **Preprint**
 arXiv cs.AI · 2026-12-18 · **Preprint**
 
 > arXiv:2612.29411v1 Announce Type: cross Abstract: Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information,…
-
-#### [Self-Induced Livelock in LLM Agent Harnesses](<https://arxiv.org/abs/2612.29384>)
-
-arXiv cs.AI · 2026-12-18 · **Preprint**
-
-> arXiv:2612.29384v1 Announce Type: cross Abstract: A coding agent can read the right files yet never see them together. Its harness calls the language model…
-
-#### [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](<https://arxiv.org/abs/2612.29305>)
-
-arXiv cs.AI · 2026-12-18 · **Preprint**
-
-> arXiv:2612.29305v1 Announce Type: new Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions…
-
-#### [Coordinating AI Agent Emergency Shutdowns](<https://arxiv.org/abs/2612.29291>)
-
-arXiv cs.AI · 2026-12-18 · **Preprint**
-
-> arXiv:2612.29291v1 Announce Type: cross Abstract: AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours…
-
-#### [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
-
-Hugging Face · 2026-12-18
-
-#### [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)
-
-arXiv cs.AI · 2026-12-17 · **Preprint**
-
-> arXiv:2612.27231v1 Announce Type: cross Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

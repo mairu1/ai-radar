@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-21T14:00:00+00:00",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…",
+    "preprint": false,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://openai.com/index/gpt-ada-physics",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-21T06:00:00+00:00",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "preprint": false,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://openai.com/index/next-generation-game-development",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-21T05:44:00+00:00",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "preprint": false,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.31345",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.31345",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source…",
+    "preprint": true,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.31328",
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "url": "https://arxiv.org/abs/2612.31328",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31328v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments…",
+    "preprint": true,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.31309",
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "url": "https://arxiv.org/abs/2612.31309",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31309v1 Announce Type: new Abstract: Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face…",
+    "preprint": true,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.31265",
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "url": "https://arxiv.org/abs/2612.31265",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31265v1 Announce Type: new Abstract: Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear…",
+    "preprint": true,
+    "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.31206",
+    "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "url": "https://arxiv.org/abs/2612.31206",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "arXiv:2612.31206v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf…",
+    "preprint": true,
+    "discovered": "2026-12-21"
+  },
+  {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
