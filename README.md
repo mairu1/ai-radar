@@ -12,6 +12,24 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [Bringing real-time security oversight to AI agents](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents>)
+
+Google DeepMind · 2026-12-22
+
+> An early assessment of Google DeepMind’s built-in security oversight agent.
+
+#### [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)
+
+OpenAI · 2026-12-22
+
+> OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
+
+#### [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026>)
+
+Google AI · 2026-12-21
+
+> Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
+
 #### [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)
 
 OpenAI · 2026-12-21
@@ -30,35 +48,17 @@ OpenAI · 2026-12-21
 
 > OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
 
-#### [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
+#### [Updating Claude’s constitution](<https://www.anthropic.com/news/updating-claudes-constitution>)
 
-Google AI · 2026-12-18
+Anthropic · 2026-12-21
 
-> Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
+> We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
 
-#### [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
+#### [Piloting a speed limit on AI self-improvement](<https://www.anthropic.com/news/piloting-a-speed-limit>)
 
-OpenAI · 2026-12-18
+Anthropic · 2026-12-21
 
-> OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
-
-#### [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
-
-OpenAI · 2026-12-18
-
-> GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real…
-
-#### [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)
-
-OpenAI · 2026-12-18
-
-> Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
-
-#### [Expanding our safeguards on AI research](<https://www.anthropic.com/news/expanding-safeguards-ai-research>)
-
-Anthropic · 2026-12-18
-
-> Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves…
+> What we learned from holding a new frontier model back from capabilities research for 14 days.
 
 ### Models with published weights
 
@@ -83,6 +83,14 @@ Weight files found in the repository. Check its model card and license before us
 mistralai · 2026-12-16
 
 Task: not specified · License: mistral-5-ecosystem-open-weight-license · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/Qwen4-35B-A3B-FP4-Local](<https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local>)
+
+nvidia · 2026-12-16
+
+Task: image-text-to-text · License: apache-2.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
@@ -118,61 +126,51 @@ Task: text-generation · License: amazon-ergo-open-weights · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/NV-KERMT-70M-v2-1](<https://huggingface.co/nvidia/NV-KERMT-70M-v2-1>)
-
-nvidia · 2026-12-11
-
-Task: graph-ml · License: nvidia-open-model-agreement · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization](<https://arxiv.org/abs/2612.35415>)
+
+arXiv cs.AI · 2026-12-22 · **Preprint**
+
+> arXiv:2612.35415v1 Announce Type: cross Abstract: Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of…
+
+#### [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](<https://arxiv.org/abs/2612.35406>)
+
+arXiv cs.AI · 2026-12-22 · **Preprint**
+
+> arXiv:2612.35406v1 Announce Type: cross Abstract: Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information…
+
+#### [Agentic AI in System Identification: An Extensive Benchmark Study](<https://arxiv.org/abs/2612.35346>)
+
+arXiv cs.AI · 2026-12-22 · **Preprint**
+
+> arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and…
+
+#### [Language-Reasoning JEPA: A Latent World Model for Planning over Language](<https://arxiv.org/abs/2612.35332>)
+
+arXiv cs.AI · 2026-12-22 · **Preprint**
+
+> arXiv:2612.35332v1 Announce Type: cross Abstract: Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit…
+
+#### [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](<https://arxiv.org/abs/2612.35248>)
+
+arXiv cs.AI · 2026-12-22 · **Preprint**
+
+> arXiv:2612.35248v1 Announce Type: new Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples…
+
+#### [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](<https://huggingface.co/blog/LiquidAI/lfm3-dflash2>)
+
+Hugging Face · 2026-12-21
+
+#### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](<https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck>)
+
+Hugging Face · 2026-12-21
 
 #### [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](<https://arxiv.org/abs/2612.31345>)
 
 arXiv cs.AI · 2026-12-21 · **Preprint**
 
 > arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source…
-
-#### [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](<https://arxiv.org/abs/2612.31328>)
-
-arXiv cs.AI · 2026-12-21 · **Preprint**
-
-> arXiv:2612.31328v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments…
-
-#### [Can Misalignment Spiral out of Control in AI Agent Teams?](<https://arxiv.org/abs/2612.31309>)
-
-arXiv cs.AI · 2026-12-21 · **Preprint**
-
-> arXiv:2612.31309v1 Announce Type: new Abstract: Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face…
-
-#### [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](<https://arxiv.org/abs/2612.31265>)
-
-arXiv cs.AI · 2026-12-21 · **Preprint**
-
-> arXiv:2612.31265v1 Announce Type: new Abstract: Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear…
-
-#### [LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](<https://arxiv.org/abs/2612.31206>)
-
-arXiv cs.AI · 2026-12-21 · **Preprint**
-
-> arXiv:2612.31206v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf…
-
-#### [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
-
-Hugging Face · 2026-12-18
-
-#### [Joint Discrete Diffusion](<https://arxiv.org/abs/2612.29437>)
-
-arXiv cs.AI · 2026-12-18 · **Preprint**
-
-> arXiv:2612.29437v1 Announce Type: cross Abstract: Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.…
-
-#### [What Your Policy Cannot See: Robot Data Curation via Observability Estimation](<https://arxiv.org/abs/2612.29411>)
-
-arXiv cs.AI · 2026-12-18 · **Preprint**
-
-> arXiv:2612.29411v1 Announce Type: cross Abstract: Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information,…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

@@ -1,5 +1,115 @@
 [
   {
+    "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "source": "Google DeepMind",
+    "category": "announcements",
+    "published": "2026-12-22T14:02:46+00:00",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.35415",
+    "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+    "url": "https://arxiv.org/abs/2612.35415",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35415v1 Announce Type: cross Abstract: Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of…",
+    "preprint": true,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.35406",
+    "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+    "url": "https://arxiv.org/abs/2612.35406",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35406v1 Announce Type: cross Abstract: Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information…",
+    "preprint": true,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.35346",
+    "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+    "url": "https://arxiv.org/abs/2612.35346",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and…",
+    "preprint": true,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.35332",
+    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+    "url": "https://arxiv.org/abs/2612.35332",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35332v1 Announce Type: cross Abstract: Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit…",
+    "preprint": true,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.35248",
+    "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+    "url": "https://arxiv.org/abs/2612.35248",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35248v1 Announce Type: new Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples…",
+    "preprint": true,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-22T00:00:00+00:00",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-12-21T18:12:39+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-12-21T17:08:49+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-21T16:00:00+00:00",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
     "id": "https://openai.com/index/voyager",
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
@@ -86,6 +196,72 @@
     "summary": "arXiv:2612.31206v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf…",
     "preprint": true,
     "discovered": "2026-12-21"
+  },
+  {
+    "id": "https://www.anthropic.com/research/aligning-claude",
+    "title": "Sharing our current approach to aligning Claude",
+    "url": "https://www.anthropic.com/research/aligning-claude",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our…",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "title": "How AI is changing AI research",
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of…",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "title": "Updating Claude’s constitution",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "source": "Anthropic",
+    "category": "announcements",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "source": "Anthropic",
+    "category": "announcements",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "preprint": false,
+    "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-21T00:00:00+00:00",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "preprint": false,
+    "discovered": "2026-12-22"
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
@@ -524,6 +700,20 @@
     "summary": "arXiv:2612.24956v1 Announce Type: cross Abstract: How an economic shock propagates through the heterogeneous decisions of diverse economic roles and emerges as aggregate fluctuations is…",
     "preprint": true,
     "discovered": "2026-12-16"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
+    "title": "nvidia/Qwen4-35B-A3B-FP4-Local",
+    "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-12-16T03:50:17+00:00",
+    "summary": "",
+    "license": "apache-2.0",
+    "task": "image-text-to-text",
+    "gated": false,
+    "weight_files": 9,
+    "discovered": "2026-12-22"
   },
   {
     "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
