@@ -1,5 +1,71 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.37731",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "https://arxiv.org/abs/2612.37731",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-23T05:00:00+00:00",
+    "summary": "arXiv:2612.37731v1 Announce Type: cross Abstract: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different…",
+    "preprint": true,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.37697",
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "url": "https://arxiv.org/abs/2612.37697",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-23T05:00:00+00:00",
+    "summary": "arXiv:2612.37697v1 Announce Type: cross Abstract: Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video…",
+    "preprint": true,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.37644",
+    "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+    "url": "https://arxiv.org/abs/2612.37644",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-23T05:00:00+00:00",
+    "summary": "arXiv:2612.37644v1 Announce Type: cross Abstract: Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults…",
+    "preprint": true,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.37618",
+    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+    "url": "https://arxiv.org/abs/2612.37618",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-23T05:00:00+00:00",
+    "summary": "arXiv:2612.37618v1 Announce Type: cross Abstract: Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party…",
+    "preprint": true,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.37610",
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "url": "https://arxiv.org/abs/2612.37610",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-23T05:00:00+00:00",
+    "summary": "arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch…",
+    "preprint": true,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-22T19:00:00+00:00",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "preprint": false,
+    "discovered": "2026-12-23"
+  },
+  {
     "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
     "title": "Bringing real-time security oversight to AI agents",
     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
@@ -9,6 +75,28 @@
     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
     "preprint": false,
     "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://mistral.ai/news/mistral-discovery",
+    "title": "Mistral Discovery: Open Science Research Team | Mistral",
+    "url": "https://mistral.ai/news/mistral-discovery",
+    "source": "Mistral AI",
+    "category": "announcements",
+    "published": "2026-12-22T12:00:42+00:00",
+    "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+    "preprint": false,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-22T12:00:00+00:00",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "preprint": false,
+    "discovered": "2026-12-23"
   },
   {
     "id": "https://arxiv.org/abs/2612.35415",
@@ -64,6 +152,17 @@
     "summary": "arXiv:2612.35248v1 Announce Type: new Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples…",
     "preprint": true,
     "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-22T00:00:00+00:00",
+    "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter,…",
+    "preprint": false,
+    "discovered": "2026-12-23"
   },
   {
     "id": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -262,6 +361,34 @@
     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
     "preprint": false,
     "discovered": "2026-12-22"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-12-20T00:57:35+00:00",
+    "summary": "",
+    "license": "openmdw-1.1",
+    "task": "text-generation",
+    "gated": false,
+    "weight_files": 2,
+    "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "source": "nvidia",
+    "category": "models",
+    "published": "2026-12-20T00:56:37+00:00",
+    "summary": "",
+    "license": "openmdw-1.1",
+    "task": "text-generation",
+    "gated": false,
+    "weight_files": 2,
+    "discovered": "2026-12-23"
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",

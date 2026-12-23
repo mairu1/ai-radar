@@ -12,11 +12,29 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)
+
+OpenAI · 2026-12-22
+
+> Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+
 #### [Bringing real-time security oversight to AI agents](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents>)
 
 Google DeepMind · 2026-12-22
 
 > An early assessment of Google DeepMind’s built-in security oversight agent.
+
+#### [Mistral Discovery: Open Science Research Team \| Mistral](<https://mistral.ai/news/mistral-discovery>)
+
+Mistral AI · 2026-12-22
+
+> Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
+
+#### [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)
+
+OpenAI · 2026-12-22
+
+> OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
 #### [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)
 
@@ -42,25 +60,23 @@ OpenAI · 2026-12-21
 
 > In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
 
-#### [The next generation of game development](<https://openai.com/index/next-generation-game-development>)
-
-OpenAI · 2026-12-21
-
-> OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
-
-#### [Updating Claude’s constitution](<https://www.anthropic.com/news/updating-claudes-constitution>)
-
-Anthropic · 2026-12-21
-
-> We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
-
-#### [Piloting a speed limit on AI self-improvement](<https://www.anthropic.com/news/piloting-a-speed-limit>)
-
-Anthropic · 2026-12-21
-
-> What we learned from holding a new frontier model back from capabilities research for 14 days.
-
 ### Models with published weights
+
+#### [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4](<https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4>)
+
+nvidia · 2026-12-20
+
+Task: text-generation · License: openmdw-1.1 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
+#### [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16](<https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16>)
+
+nvidia · 2026-12-20
+
+Task: text-generation · License: openmdw-1.1 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
 
 #### [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](<https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B>)
 
@@ -110,23 +126,37 @@ Task: image-segmentation · License: nvidia-open-model-license · Access: ungate
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [deepseek-ai/DeepSeek-V4.1-Flash-1214](<https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>)
-
-deepseek-ai · 2026-12-12
-
-Task: image-text-to-text · License: mit · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
-#### [nvidia/Amazon-FMR-Ergo-NVFP4](<https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4>)
-
-nvidia · 2026-12-11
-
-Task: text-generation · License: amazon-ergo-open-weights · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](<https://arxiv.org/abs/2612.37731>)
+
+arXiv cs.AI · 2026-12-23 · **Preprint**
+
+> arXiv:2612.37731v1 Announce Type: cross Abstract: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different…
+
+#### [VoxWM: A Self-Evolving Voxel World Model](<https://arxiv.org/abs/2612.37697>)
+
+arXiv cs.AI · 2026-12-23 · **Preprint**
+
+> arXiv:2612.37697v1 Announce Type: cross Abstract: Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video…
+
+#### [ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding](<https://arxiv.org/abs/2612.37644>)
+
+arXiv cs.AI · 2026-12-23 · **Preprint**
+
+> arXiv:2612.37644v1 Announce Type: cross Abstract: Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults…
+
+#### [Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs](<https://arxiv.org/abs/2612.37618>)
+
+arXiv cs.AI · 2026-12-23 · **Preprint**
+
+> arXiv:2612.37618v1 Announce Type: cross Abstract: Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party…
+
+#### [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](<https://arxiv.org/abs/2612.37610>)
+
+arXiv cs.AI · 2026-12-23 · **Preprint**
+
+> arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch…
 
 #### [SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization](<https://arxiv.org/abs/2612.35415>)
 
@@ -145,32 +175,6 @@ arXiv cs.AI · 2026-12-22 · **Preprint**
 arXiv cs.AI · 2026-12-22 · **Preprint**
 
 > arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and…
-
-#### [Language-Reasoning JEPA: A Latent World Model for Planning over Language](<https://arxiv.org/abs/2612.35332>)
-
-arXiv cs.AI · 2026-12-22 · **Preprint**
-
-> arXiv:2612.35332v1 Announce Type: cross Abstract: Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit…
-
-#### [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](<https://arxiv.org/abs/2612.35248>)
-
-arXiv cs.AI · 2026-12-22 · **Preprint**
-
-> arXiv:2612.35248v1 Announce Type: new Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples…
-
-#### [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](<https://huggingface.co/blog/LiquidAI/lfm3-dflash2>)
-
-Hugging Face · 2026-12-21
-
-#### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](<https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck>)
-
-Hugging Face · 2026-12-21
-
-#### [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](<https://arxiv.org/abs/2612.31345>)
-
-arXiv cs.AI · 2026-12-21 · **Preprint**
-
-> arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
