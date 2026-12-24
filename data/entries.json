@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.39754",
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "url": "https://arxiv.org/abs/2612.39754",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39754v1 Announce Type: new Abstract: Web agents now book, buy, and post for users on real websites, but doing everything a user asks can…",
+    "preprint": true,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.39739",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "url": "https://arxiv.org/abs/2612.39739",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39739v1 Announce Type: new Abstract: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around…",
+    "preprint": true,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.39625",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "url": "https://arxiv.org/abs/2612.39625",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39625v1 Announce Type: new Abstract: As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains…",
+    "preprint": true,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.39541",
+    "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+    "url": "https://arxiv.org/abs/2612.39541",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39541v1 Announce Type: cross Abstract: Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency…",
+    "preprint": true,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.39531",
+    "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+    "url": "https://arxiv.org/abs/2612.39531",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39531v1 Announce Type: new Abstract: Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token…",
+    "preprint": true,
+    "discovered": "2026-12-24"
+  },
+  {
     "id": "https://arxiv.org/abs/2612.37731",
     "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
     "url": "https://arxiv.org/abs/2612.37731",
@@ -53,6 +108,39 @@
     "summary": "arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch…",
     "preprint": true,
     "discovered": "2026-12-23"
+  },
+  {
+    "id": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "title": "Tools for building a golden library for all of mathematics",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "source": "Anthropic Research",
+    "category": "research",
+    "published": "2026-12-23T00:00:00+00:00",
+    "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist…",
+    "preprint": false,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-23T00:00:00+00:00",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "preprint": false,
+    "discovered": "2026-12-24"
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "category": "announcements",
+    "published": "2026-12-23T00:00:00+00:00",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "preprint": false,
+    "discovered": "2026-12-24"
   },
   {
     "id": "https://openai.com/index/chatgpt-financial-services-updates",

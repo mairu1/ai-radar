@@ -12,6 +12,18 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)
+
+OpenAI · 2026-12-23
+
+> OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+
+#### [Animating worlds](<https://openai.com/index/animating-worlds>)
+
+OpenAI · 2026-12-23
+
+> A deeper preview of how artists can use AI to create and refine fully editable animations.
+
 #### [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)
 
 OpenAI · 2026-12-22
@@ -47,18 +59,6 @@ OpenAI · 2026-12-22
 Google AI · 2026-12-21
 
 > Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
-
-#### [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)
-
-OpenAI · 2026-12-21
-
-> OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…
-
-#### [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)
-
-OpenAI · 2026-12-21
-
-> In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
 
 ### Models with published weights
 
@@ -128,6 +128,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](<https://arxiv.org/abs/2612.39754>)
+
+arXiv cs.AI · 2026-12-24 · **Preprint**
+
+> arXiv:2612.39754v1 Announce Type: new Abstract: Web agents now book, buy, and post for users on real websites, but doing everything a user asks can…
+
+#### [The Harness: One Agent Harness for Anything that Acts](<https://arxiv.org/abs/2612.39739>)
+
+arXiv cs.AI · 2026-12-24 · **Preprint**
+
+> arXiv:2612.39739v1 Announce Type: new Abstract: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around…
+
+#### [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](<https://arxiv.org/abs/2612.39625>)
+
+arXiv cs.AI · 2026-12-24 · **Preprint**
+
+> arXiv:2612.39625v1 Announce Type: new Abstract: As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains…
+
+#### [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](<https://arxiv.org/abs/2612.39541>)
+
+arXiv cs.AI · 2026-12-24 · **Preprint**
+
+> arXiv:2612.39541v1 Announce Type: cross Abstract: Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency…
+
+#### [ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning](<https://arxiv.org/abs/2612.39531>)
+
+arXiv cs.AI · 2026-12-24 · **Preprint**
+
+> arXiv:2612.39531v1 Announce Type: new Abstract: Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token…
+
 #### [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](<https://arxiv.org/abs/2612.37731>)
 
 arXiv cs.AI · 2026-12-23 · **Preprint**
@@ -145,36 +175,6 @@ arXiv cs.AI · 2026-12-23 · **Preprint**
 arXiv cs.AI · 2026-12-23 · **Preprint**
 
 > arXiv:2612.37644v1 Announce Type: cross Abstract: Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults…
-
-#### [Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs](<https://arxiv.org/abs/2612.37618>)
-
-arXiv cs.AI · 2026-12-23 · **Preprint**
-
-> arXiv:2612.37618v1 Announce Type: cross Abstract: Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party…
-
-#### [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](<https://arxiv.org/abs/2612.37610>)
-
-arXiv cs.AI · 2026-12-23 · **Preprint**
-
-> arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch…
-
-#### [SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization](<https://arxiv.org/abs/2612.35415>)
-
-arXiv cs.AI · 2026-12-22 · **Preprint**
-
-> arXiv:2612.35415v1 Announce Type: cross Abstract: Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of…
-
-#### [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](<https://arxiv.org/abs/2612.35406>)
-
-arXiv cs.AI · 2026-12-22 · **Preprint**
-
-> arXiv:2612.35406v1 Announce Type: cross Abstract: Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information…
-
-#### [Agentic AI in System Identification: An Extensive Benchmark Study](<https://arxiv.org/abs/2612.35346>)
-
-arXiv cs.AI · 2026-12-22 · **Preprint**
-
-> arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
