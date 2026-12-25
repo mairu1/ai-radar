@@ -128,6 +128,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>)
+
+arXiv cs.AI · 2026-12-25 · **Preprint**
+
+> arXiv:2612.41437v1 Announce Type: cross Abstract: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without…
+
+#### [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](<https://arxiv.org/abs/2612.41435>)
+
+arXiv cs.AI · 2026-12-25 · **Preprint**
+
+> arXiv:2612.41435v1 Announce Type: new Abstract: Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and…
+
+#### [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](<https://arxiv.org/abs/2612.41432>)
+
+arXiv cs.AI · 2026-12-25 · **Preprint**
+
+> arXiv:2612.41432v1 Announce Type: cross Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead,…
+
+#### [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](<https://arxiv.org/abs/2612.41423>)
+
+arXiv cs.AI · 2026-12-25 · **Preprint**
+
+> arXiv:2612.41423v1 Announce Type: cross Abstract: Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and…
+
+#### [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](<https://arxiv.org/abs/2612.41397>)
+
+arXiv cs.AI · 2026-12-25 · **Preprint**
+
+> arXiv:2612.41397v1 Announce Type: cross Abstract: A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP…
+
 #### [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](<https://arxiv.org/abs/2612.39754>)
 
 arXiv cs.AI · 2026-12-24 · **Preprint**
@@ -145,36 +175,6 @@ arXiv cs.AI · 2026-12-24 · **Preprint**
 arXiv cs.AI · 2026-12-24 · **Preprint**
 
 > arXiv:2612.39625v1 Announce Type: new Abstract: As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains…
-
-#### [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](<https://arxiv.org/abs/2612.39541>)
-
-arXiv cs.AI · 2026-12-24 · **Preprint**
-
-> arXiv:2612.39541v1 Announce Type: cross Abstract: Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency…
-
-#### [ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning](<https://arxiv.org/abs/2612.39531>)
-
-arXiv cs.AI · 2026-12-24 · **Preprint**
-
-> arXiv:2612.39531v1 Announce Type: new Abstract: Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token…
-
-#### [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](<https://arxiv.org/abs/2612.37731>)
-
-arXiv cs.AI · 2026-12-23 · **Preprint**
-
-> arXiv:2612.37731v1 Announce Type: cross Abstract: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different…
-
-#### [VoxWM: A Self-Evolving Voxel World Model](<https://arxiv.org/abs/2612.37697>)
-
-arXiv cs.AI · 2026-12-23 · **Preprint**
-
-> arXiv:2612.37697v1 Announce Type: cross Abstract: Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video…
-
-#### [ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding](<https://arxiv.org/abs/2612.37644>)
-
-arXiv cs.AI · 2026-12-23 · **Preprint**
-
-> arXiv:2612.37644v1 Announce Type: cross Abstract: Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.41437",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.41437",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.41437v1 Announce Type: cross Abstract: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without…",
+    "preprint": true,
+    "discovered": "2026-12-25"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.41435",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "url": "https://arxiv.org/abs/2612.41435",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.41435v1 Announce Type: new Abstract: Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and…",
+    "preprint": true,
+    "discovered": "2026-12-25"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.41432",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "https://arxiv.org/abs/2612.41432",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.41432v1 Announce Type: cross Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead,…",
+    "preprint": true,
+    "discovered": "2026-12-25"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.41423",
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "url": "https://arxiv.org/abs/2612.41423",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.41423v1 Announce Type: cross Abstract: Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and…",
+    "preprint": true,
+    "discovered": "2026-12-25"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.41397",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-25T05:00:00+00:00",
+    "summary": "arXiv:2612.41397v1 Announce Type: cross Abstract: A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP…",
+    "preprint": true,
+    "discovered": "2026-12-25"
+  },
+  {
     "id": "https://arxiv.org/abs/2612.39754",
     "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
     "url": "https://arxiv.org/abs/2612.39754",
