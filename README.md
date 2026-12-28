@@ -12,6 +12,16 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027>)
+
+Google AI · 2026-12-28
+
+> Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar…
+
+#### [Dedicated cryptanalysis safeguards for Gemini](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini>)
+
+Google DeepMind · 2026-12-27
+
 #### [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)
 
 OpenAI · 2026-12-23
@@ -47,18 +57,6 @@ Mistral AI · 2026-12-22
 OpenAI · 2026-12-22
 
 > OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
-
-#### [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)
-
-OpenAI · 2026-12-22
-
-> OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
-
-#### [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026>)
-
-Google AI · 2026-12-21
-
-> Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
 
 ### Models with published weights
 

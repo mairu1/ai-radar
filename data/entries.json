@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-28T16:00:00+00:00",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar…",
+    "preprint": false,
+    "discovered": "2026-12-28"
+  },
+  {
+    "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "source": "Google DeepMind",
+    "category": "announcements",
+    "published": "2026-12-27T14:50:31+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2026-12-28"
+  },
+  {
     "id": "https://arxiv.org/abs/2612.41437",
     "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
     "url": "https://arxiv.org/abs/2612.41437",
