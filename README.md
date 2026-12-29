@@ -126,6 +126,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [Probabilistic Reasoning Over Visual Evidence for Compositional VQA](<https://arxiv.org/abs/2612.45335>)
+
+arXiv cs.AI · 2026-12-29 · **Preprint**
+
+> arXiv:2612.45335v1 Announce Type: cross Abstract: Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose…
+
+#### [Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](<https://arxiv.org/abs/2612.45306>)
+
+arXiv cs.AI · 2026-12-29 · **Preprint**
+
+> arXiv:2612.45306v1 Announce Type: cross Abstract: LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether…
+
+#### [Decorum: Rule Evolution in Multi-Agent Forums](<https://arxiv.org/abs/2612.45269>)
+
+arXiv cs.AI · 2026-12-29 · **Preprint**
+
+> arXiv:2612.45269v1 Announce Type: cross Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of…
+
+#### [LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming](<https://arxiv.org/abs/2612.45266>)
+
+arXiv cs.AI · 2026-12-29 · **Preprint**
+
+> arXiv:2612.45266v1 Announce Type: cross Abstract: Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for…
+
+#### [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](<https://arxiv.org/abs/2612.45239>)
+
+arXiv cs.AI · 2026-12-29 · **Preprint**
+
+> arXiv:2612.45239v1 Announce Type: cross Abstract: Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech,…
+
 #### [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>)
 
 arXiv cs.AI · 2026-12-25 · **Preprint**
@@ -143,36 +173,6 @@ arXiv cs.AI · 2026-12-25 · **Preprint**
 arXiv cs.AI · 2026-12-25 · **Preprint**
 
 > arXiv:2612.41432v1 Announce Type: cross Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead,…
-
-#### [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](<https://arxiv.org/abs/2612.41423>)
-
-arXiv cs.AI · 2026-12-25 · **Preprint**
-
-> arXiv:2612.41423v1 Announce Type: cross Abstract: Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and…
-
-#### [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](<https://arxiv.org/abs/2612.41397>)
-
-arXiv cs.AI · 2026-12-25 · **Preprint**
-
-> arXiv:2612.41397v1 Announce Type: cross Abstract: A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP…
-
-#### [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](<https://arxiv.org/abs/2612.39754>)
-
-arXiv cs.AI · 2026-12-24 · **Preprint**
-
-> arXiv:2612.39754v1 Announce Type: new Abstract: Web agents now book, buy, and post for users on real websites, but doing everything a user asks can…
-
-#### [The Harness: One Agent Harness for Anything that Acts](<https://arxiv.org/abs/2612.39739>)
-
-arXiv cs.AI · 2026-12-24 · **Preprint**
-
-> arXiv:2612.39739v1 Announce Type: new Abstract: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around…
-
-#### [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](<https://arxiv.org/abs/2612.39625>)
-
-arXiv cs.AI · 2026-12-24 · **Preprint**
-
-> arXiv:2612.39625v1 Announce Type: new Abstract: As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

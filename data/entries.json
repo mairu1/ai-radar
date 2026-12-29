@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.45335",
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "url": "https://arxiv.org/abs/2612.45335",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-29T05:00:00+00:00",
+    "summary": "arXiv:2612.45335v1 Announce Type: cross Abstract: Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose…",
+    "preprint": true,
+    "discovered": "2026-12-29"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.45306",
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "url": "https://arxiv.org/abs/2612.45306",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-29T05:00:00+00:00",
+    "summary": "arXiv:2612.45306v1 Announce Type: cross Abstract: LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether…",
+    "preprint": true,
+    "discovered": "2026-12-29"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.45269",
+    "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+    "url": "https://arxiv.org/abs/2612.45269",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-29T05:00:00+00:00",
+    "summary": "arXiv:2612.45269v1 Announce Type: cross Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of…",
+    "preprint": true,
+    "discovered": "2026-12-29"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.45266",
+    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "url": "https://arxiv.org/abs/2612.45266",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-29T05:00:00+00:00",
+    "summary": "arXiv:2612.45266v1 Announce Type: cross Abstract: Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for…",
+    "preprint": true,
+    "discovered": "2026-12-29"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.45239",
+    "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.45239",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-29T05:00:00+00:00",
+    "summary": "arXiv:2612.45239v1 Announce Type: cross Abstract: Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech,…",
+    "preprint": true,
+    "discovered": "2026-12-29"
+  },
+  {
     "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
     "title": "6 ways to stick to your 2027 resolutions with Search",
     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
