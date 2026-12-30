@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.47170",
+    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+    "url": "https://arxiv.org/abs/2612.47170",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-30T05:00:00+00:00",
+    "summary": "arXiv:2612.47170v1 Announce Type: cross Abstract: Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over…",
+    "preprint": true,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.47164",
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "url": "https://arxiv.org/abs/2612.47164",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-30T05:00:00+00:00",
+    "summary": "arXiv:2612.47164v1 Announce Type: cross Abstract: Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and…",
+    "preprint": true,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.47157",
+    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "url": "https://arxiv.org/abs/2612.47157",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-30T05:00:00+00:00",
+    "summary": "arXiv:2612.47157v1 Announce Type: cross Abstract: Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.…",
+    "preprint": true,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.47153",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "url": "https://arxiv.org/abs/2612.47153",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-30T05:00:00+00:00",
+    "summary": "arXiv:2612.47153v1 Announce Type: cross Abstract: Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices…",
+    "preprint": true,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.47064",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "url": "https://arxiv.org/abs/2612.47064",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2026-12-30T05:00:00+00:00",
+    "summary": "arXiv:2612.47064v1 Announce Type: cross Abstract: Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js,…",
+    "preprint": true,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-29T15:00:00+00:00",
+    "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+    "preprint": false,
+    "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "source": "Google AI",
+    "category": "announcements",
+    "published": "2026-12-29T15:00:00+00:00",
+    "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+    "preprint": false,
+    "discovered": "2026-12-30"
+  },
+  {
     "id": "https://arxiv.org/abs/2612.45335",
     "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
     "url": "https://arxiv.org/abs/2612.45335",

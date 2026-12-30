@@ -12,6 +12,18 @@ Publisher excerpts reflect their claims. Research entries are not independently 
 
 ### Company announcements
 
+#### [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026>)
+
+Google AI · 2026-12-29
+
+> Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals
+
+#### [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026>)
+
+Google AI · 2026-12-29
+
+> Curved arc highlighting Frontier &amp; creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.
+
 #### [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027>)
 
 Google AI · 2026-12-28
@@ -45,18 +57,6 @@ OpenAI · 2026-12-22
 Google DeepMind · 2026-12-22
 
 > An early assessment of Google DeepMind’s built-in security oversight agent.
-
-#### [Mistral Discovery: Open Science Research Team \| Mistral](<https://mistral.ai/news/mistral-discovery>)
-
-Mistral AI · 2026-12-22
-
-> Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
-
-#### [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)
-
-OpenAI · 2026-12-22
-
-> OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
 ### Models with published weights
 
@@ -126,6 +126,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [Selection Regret: Validating Automatic Evaluators for Robot Policies](<https://arxiv.org/abs/2612.47170>)
+
+arXiv cs.AI · 2026-12-30 · **Preprint**
+
+> arXiv:2612.47170v1 Announce Type: cross Abstract: Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over…
+
+#### [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](<https://arxiv.org/abs/2612.47164>)
+
+arXiv cs.AI · 2026-12-30 · **Preprint**
+
+> arXiv:2612.47164v1 Announce Type: cross Abstract: Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and…
+
+#### [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](<https://arxiv.org/abs/2612.47157>)
+
+arXiv cs.AI · 2026-12-30 · **Preprint**
+
+> arXiv:2612.47157v1 Announce Type: cross Abstract: Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.…
+
+#### [Trojan Workers in Decentralized LLM Inference](<https://arxiv.org/abs/2612.47153>)
+
+arXiv cs.AI · 2026-12-30 · **Preprint**
+
+> arXiv:2612.47153v1 Announce Type: cross Abstract: Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices…
+
+#### [Discovering Efficient Formulas from Code World Models](<https://arxiv.org/abs/2612.47064>)
+
+arXiv cs.AI · 2026-12-30 · **Preprint**
+
+> arXiv:2612.47064v1 Announce Type: cross Abstract: Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js,…
+
 #### [Probabilistic Reasoning Over Visual Evidence for Compositional VQA](<https://arxiv.org/abs/2612.45335>)
 
 arXiv cs.AI · 2026-12-29 · **Preprint**
@@ -143,36 +173,6 @@ arXiv cs.AI · 2026-12-29 · **Preprint**
 arXiv cs.AI · 2026-12-29 · **Preprint**
 
 > arXiv:2612.45269v1 Announce Type: cross Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of…
-
-#### [LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming](<https://arxiv.org/abs/2612.45266>)
-
-arXiv cs.AI · 2026-12-29 · **Preprint**
-
-> arXiv:2612.45266v1 Announce Type: cross Abstract: Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for…
-
-#### [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](<https://arxiv.org/abs/2612.45239>)
-
-arXiv cs.AI · 2026-12-29 · **Preprint**
-
-> arXiv:2612.45239v1 Announce Type: cross Abstract: Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech,…
-
-#### [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>)
-
-arXiv cs.AI · 2026-12-25 · **Preprint**
-
-> arXiv:2612.41437v1 Announce Type: cross Abstract: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without…
-
-#### [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](<https://arxiv.org/abs/2612.41435>)
-
-arXiv cs.AI · 2026-12-25 · **Preprint**
-
-> arXiv:2612.41435v1 Announce Type: new Abstract: Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and…
-
-#### [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](<https://arxiv.org/abs/2612.41432>)
-
-arXiv cs.AI · 2026-12-25 · **Preprint**
-
-> arXiv:2612.41432v1 Announce Type: cross Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead,…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
