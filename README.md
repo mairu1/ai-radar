@@ -60,6 +60,14 @@ Google DeepMind · 2026-12-22
 
 ### Models with published weights
 
+#### [microsoft/MoGe-4D](<https://huggingface.co/microsoft/MoGe-4D>)
+
+microsoft · 2026-12-27
+
+Task: depth-estimation · License: cc-by-nc-4.0 · Access: ungated
+
+Weight files found in the repository. Check its model card and license before use.
+
 #### [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4](<https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4>)
 
 nvidia · 2026-12-20
@@ -116,15 +124,37 @@ Task: text-generation · License: apache-2.0 · Access: ungated
 
 Weight files found in the repository. Check its model card and license before use.
 
-#### [nvidia/scenefields](<https://huggingface.co/nvidia/scenefields>)
-
-nvidia · 2026-12-12
-
-Task: image-segmentation · License: nvidia-open-model-license · Access: ungated
-
-Weight files found in the repository. Check its model card and license before use.
-
 ### Research & engineering
+
+#### [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](<https://arxiv.org/abs/2612.49124>)
+
+arXiv cs.AI · 2026-12-31 · **Preprint**
+
+> arXiv:2612.49124v1 Announce Type: cross Abstract: We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center…
+
+#### [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](<https://arxiv.org/abs/2612.49102>)
+
+arXiv cs.AI · 2026-12-31 · **Preprint**
+
+> arXiv:2612.49102v1 Announce Type: new Abstract: Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal…
+
+#### [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](<https://arxiv.org/abs/2612.49083>)
+
+arXiv cs.AI · 2026-12-31 · **Preprint**
+
+> arXiv:2612.49083v1 Announce Type: cross Abstract: Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific…
+
+#### [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](<https://arxiv.org/abs/2612.48936>)
+
+arXiv cs.AI · 2026-12-31 · **Preprint**
+
+> arXiv:2612.48936v1 Announce Type: new Abstract: LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction…
+
+#### [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](<https://arxiv.org/abs/2612.48917>)
+
+arXiv cs.AI · 2026-12-31 · **Preprint**
+
+> arXiv:2612.48917v1 Announce Type: new Abstract: Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains…
 
 #### [Selection Regret: Validating Automatic Evaluators for Robot Policies](<https://arxiv.org/abs/2612.47170>)
 
@@ -143,36 +173,6 @@ arXiv cs.AI · 2026-12-30 · **Preprint**
 arXiv cs.AI · 2026-12-30 · **Preprint**
 
 > arXiv:2612.47157v1 Announce Type: cross Abstract: Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.…
-
-#### [Trojan Workers in Decentralized LLM Inference](<https://arxiv.org/abs/2612.47153>)
-
-arXiv cs.AI · 2026-12-30 · **Preprint**
-
-> arXiv:2612.47153v1 Announce Type: cross Abstract: Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices…
-
-#### [Discovering Efficient Formulas from Code World Models](<https://arxiv.org/abs/2612.47064>)
-
-arXiv cs.AI · 2026-12-30 · **Preprint**
-
-> arXiv:2612.47064v1 Announce Type: cross Abstract: Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js,…
-
-#### [Probabilistic Reasoning Over Visual Evidence for Compositional VQA](<https://arxiv.org/abs/2612.45335>)
-
-arXiv cs.AI · 2026-12-29 · **Preprint**
-
-> arXiv:2612.45335v1 Announce Type: cross Abstract: Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose…
-
-#### [Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](<https://arxiv.org/abs/2612.45306>)
-
-arXiv cs.AI · 2026-12-29 · **Preprint**
-
-> arXiv:2612.45306v1 Announce Type: cross Abstract: LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether…
-
-#### [Decorum: Rule Evolution in Multi-Agent Forums](<https://arxiv.org/abs/2612.45269>)
-
-arXiv cs.AI · 2026-12-29 · **Preprint**
-
-> arXiv:2612.45269v1 Announce Type: cross Abstract: Recent work has found that teams of LLM agents can far outperform single agents at a wide range of…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->
