@@ -126,6 +126,36 @@ Weight files found in the repository. Check its model card and license before us
 
 ### Research & engineering
 
+#### [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](<https://arxiv.org/abs/2612.51184>)
+
+arXiv cs.AI · 2027-01-01 · **Preprint**
+
+> arXiv:2612.51184v1 Announce Type: new Abstract: Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior…
+
+#### [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](<https://arxiv.org/abs/2612.51130>)
+
+arXiv cs.AI · 2027-01-01 · **Preprint**
+
+> arXiv:2612.51130v1 Announce Type: cross Abstract: Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone…
+
+#### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](<https://arxiv.org/abs/2612.51122>)
+
+arXiv cs.AI · 2027-01-01 · **Preprint**
+
+> arXiv:2612.51122v1 Announce Type: cross Abstract: World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs…
+
+#### [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](<https://arxiv.org/abs/2612.51117>)
+
+arXiv cs.AI · 2027-01-01 · **Preprint**
+
+> arXiv:2612.51117v1 Announce Type: cross Abstract: State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal…
+
+#### [Modeling Longitudinal Patient States with an EHR World Model](<https://arxiv.org/abs/2612.51114>)
+
+arXiv cs.AI · 2027-01-01 · **Preprint**
+
+> arXiv:2612.51114v1 Announce Type: cross Abstract: Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health…
+
 #### [Optimizing Differentially Private Inference for Heterogeneous Data Partitions](<https://arxiv.org/abs/2612.49124>)
 
 arXiv cs.AI · 2026-12-31 · **Preprint**
@@ -143,36 +173,6 @@ arXiv cs.AI · 2026-12-31 · **Preprint**
 arXiv cs.AI · 2026-12-31 · **Preprint**
 
 > arXiv:2612.49083v1 Announce Type: cross Abstract: Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific…
-
-#### [ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols](<https://arxiv.org/abs/2612.48936>)
-
-arXiv cs.AI · 2026-12-31 · **Preprint**
-
-> arXiv:2612.48936v1 Announce Type: new Abstract: LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction…
-
-#### [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](<https://arxiv.org/abs/2612.48917>)
-
-arXiv cs.AI · 2026-12-31 · **Preprint**
-
-> arXiv:2612.48917v1 Announce Type: new Abstract: Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains…
-
-#### [Selection Regret: Validating Automatic Evaluators for Robot Policies](<https://arxiv.org/abs/2612.47170>)
-
-arXiv cs.AI · 2026-12-30 · **Preprint**
-
-> arXiv:2612.47170v1 Announce Type: cross Abstract: Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over…
-
-#### [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](<https://arxiv.org/abs/2612.47164>)
-
-arXiv cs.AI · 2026-12-30 · **Preprint**
-
-> arXiv:2612.47164v1 Announce Type: cross Abstract: Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and…
-
-#### [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](<https://arxiv.org/abs/2612.47157>)
-
-arXiv cs.AI · 2026-12-30 · **Preprint**
-
-> arXiv:2612.47157v1 Announce Type: cross Abstract: Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.…
 
 [Browse all daily digests](digests/README.md).
 <!-- radar:end -->

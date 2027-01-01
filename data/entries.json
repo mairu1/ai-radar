@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://arxiv.org/abs/2612.51184",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "url": "https://arxiv.org/abs/2612.51184",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2027-01-01T05:00:00+00:00",
+    "summary": "arXiv:2612.51184v1 Announce Type: new Abstract: Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior…",
+    "preprint": true,
+    "discovered": "2027-01-01"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.51130",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "url": "https://arxiv.org/abs/2612.51130",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2027-01-01T05:00:00+00:00",
+    "summary": "arXiv:2612.51130v1 Announce Type: cross Abstract: Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone…",
+    "preprint": true,
+    "discovered": "2027-01-01"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.51122",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "url": "https://arxiv.org/abs/2612.51122",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2027-01-01T05:00:00+00:00",
+    "summary": "arXiv:2612.51122v1 Announce Type: cross Abstract: World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs…",
+    "preprint": true,
+    "discovered": "2027-01-01"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.51117",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "url": "https://arxiv.org/abs/2612.51117",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2027-01-01T05:00:00+00:00",
+    "summary": "arXiv:2612.51117v1 Announce Type: cross Abstract: State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal…",
+    "preprint": true,
+    "discovered": "2027-01-01"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.51114",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "url": "https://arxiv.org/abs/2612.51114",
+    "source": "arXiv cs.AI",
+    "category": "research",
+    "published": "2027-01-01T05:00:00+00:00",
+    "summary": "arXiv:2612.51114v1 Announce Type: cross Abstract: Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health…",
+    "preprint": true,
+    "discovered": "2027-01-01"
+  },
+  {
     "id": "https://arxiv.org/abs/2612.49124",
     "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
     "url": "https://arxiv.org/abs/2612.49124",
@@ -108,6 +163,17 @@
     "summary": "arXiv:2612.47064v1 Announce Type: cross Abstract: Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js,…",
     "preprint": true,
     "discovered": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "category": "research",
+    "published": "2026-12-30T00:00:00+00:00",
+    "summary": "",
+    "preprint": false,
+    "discovered": "2027-01-01"
   },
   {
     "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
